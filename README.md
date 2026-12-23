@@ -21,3 +21,8 @@ Makes vertical, narrated, captioned animated Shorts (1080x1920, 30 fps) that ans
 ## Files
 - `topics.md`: ideas not used yet. `log.csv`: every Short scheduled.
 - `videos/`: hosted so the uploader can fetch them by public link.
+
+## Upload limits
+- On December 22, 2026 the Windsor account was on a trial that allows 1 YouTube upload a day (resets at midnight Pacific). Paid plans allow more. Check the plan at the start of a run (`get_current_user`).
+- Upload "pending upload" rows first. If their publish time has passed, move them to the next open slot.
+- Only make as many new Shorts as can still be uploaded that day, so unposted videos don't pile up. On a 1-a-day plan with one row pending, upload that row and make no new Short. When only one Short a day is possible, use the 7 PM slot. Tell the owner that the plan is the reason.
