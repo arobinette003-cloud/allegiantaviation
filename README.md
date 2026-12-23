@@ -19,10 +19,11 @@ Makes vertical, narrated, captioned animated Shorts (1080x1920, 30 fps) that ans
 - Useful pieces in `lib/kit.py`: `field` (sky), `plane` (generic airliner, optional cabin cutaway), `bolt`, `spark`, `head` (two-line question), `big` (large number), `pill` (label), `arr` (arrow), `rain`, `on`/`ez` (timing). `lib/draw.py` has the cabin window and window cross-section.
 
 ## Files
+- `check.py`: `slots` lists open slots, `new` blocks repeats, `log` checks the whole log. A Short may be uploaded only if `new` said OK.
 - `topics.md`: ideas not used yet. `log.csv`: every Short scheduled.
 - `videos/`: hosted so the uploader can fetch them by public link.
 
 ## Upload limits
-- Since December 22, 2026 the Windsor account is on the Basic plan (up to 100 YouTube uploads a day), so make two Shorts per run.
+- Since December 22, 2026 the Windsor account is on the Basic plan (up to 100 YouTube uploads a day), so fill every open slot `check.py slots` lists, at most 4 new Shorts per run. Keep 3 days filled ahead.
 - Upload "pending upload" rows first. If their publish time has passed, move them to the next open slot.
 - If the plan ever drops back to 1 upload a day, only make as many new Shorts as can be uploaded that day, and tell the owner that the plan is the reason.
