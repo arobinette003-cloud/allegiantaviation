@@ -1,0 +1,31 @@
+{
+ "title": "Why Is Your Flight to Tokyo Over the Arctic? #shorts",
+ "description": "That big curve on the seatback map is actually the shortcut. Here's why a flat map fools you, using New York to Tokyo.",
+ "tags": [
+  "aviation",
+  "airplane",
+  "flight path",
+  "great circle",
+  "geography"
+ ],
+ "publish_at": "2026-12-24T19:00:00-05:00",
+ "sources": [
+  "https://timeandnavigation.si.edu/node/525",
+  "https://www.flightradar24.com/blog/aviation-explainer-series/flight-paths-and-great-circles-why-are-great-circles-the-shortest-flight-path/",
+  "https://aerosavvy.com/great-circle-routes/",
+  "https://www.oag.com/blog/great-circle-routes-flight-paths",
+  "https://www.flightpaths.com/JFK-HND",
+  "https://migflug.com/afterburner/great-circle-routes-why-pacific-flights-curve-north-past-alaska/"
+ ],
+ "notes": "6,757 mi great circle JFK-HND (flightpaths.com, own spherical calculation agrees). Constant-heading line on a Mercator map: 7,965 mi by own spherical calculation, so about 1,200 mi longer. Shortest path peaks near 70 N over northern Alaska. land.json is simplified Natural Earth coastline data (public domain).",
+ "lines": [
+  "You're flying New York to Tokyo. So why is the map showing the Arctic?",
+  "Straight across looks shorter, right?",
+  "But a flat map stretches everything near the poles.",
+  "Wrap it back onto a globe, and pull a string tight between the two cities.",
+  "The string runs way up north, over the top of Alaska.",
+  "That path is about 6,750 miles.",
+  "The straight line on the flat map? Roughly 1,200 miles longer.",
+  "Real flights shift around for wind, weather, and airspace. But that curve is the shortcut."
+ ]
+}

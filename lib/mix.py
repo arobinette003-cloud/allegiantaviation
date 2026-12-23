@@ -5,16 +5,16 @@ spec=importlib.util.spec_from_file_location('sound',ep+'/sound.py');snd=importli
 v,_=sf.read(ep+'/vo.wav');v=resample_poly(v,2,1);sr=48000;T=json.load(open(ep+'/timing.json'));A=[x[0] for x in T]
 N=int((T[-1][1]+.7)*sr);t=np.arange(N)/sr;m=np.zeros(N);fx=np.zeros(N);R=np.random.default_rng(2)
 fq=lambda k:440*2**((k-69)/12);bp=lambda x,a,b:sosfilt(butter(2,[a,b],btype='band',fs=sr,output='sos'),x)
-ch=CH;bar=2.2
+ch=CH;bar=getattr(snd,'BAR',2.2);PAT=getattr(snd,'PAT',[0,3,2,1,0,3,2,1]);KICK=getattr(snd,'KICK',(0,4));DEC=getattr(snd,'DEC',10);OCT=getattr(snd,'OCT',12)
 for b in range(int(N/sr/bar)+1):
     c=ch[b%4];a=int(b*bar*sr);l=min(N-a,int((bar+.6)*sr))
     if l<=0: continue
     x=np.arange(l)/sr;e=np.minimum(1,x/.4)*np.clip((bar+.6-x)/.6,0,1)
     for k in c: m[a:a+l]+=.09*e*(np.sin(2*np.pi*fq(k)*x)+.35*np.sin(4.012*np.pi*fq(k)*x))
-    for i in range(8):
-        p=a+int(i*bar/8*sr);q=min(N-p,int(.45*sr))
-        if q>0: y=np.arange(q)/sr;m[p:p+q]+=.12*np.exp(-y*10)*np.sin(2*np.pi*fq(c[(i*3)%4]+12)*y)
-        if i%4==0 and q>0: y=np.arange(q)/sr;m[p:p+q]+=.22*np.exp(-y*11)*np.sin(2*np.pi*(48*y+3*(1-np.exp(-y*30))))
+    for i in range(len(PAT)):
+        p=a+int(i*bar/len(PAT)*sr);q=min(N-p,int(.45*sr))
+        if q>0 and PAT[i] is not None: y=np.arange(q)/sr;m[p:p+q]+=.12*np.exp(-y*DEC)*np.sin(2*np.pi*fq(c[PAT[i]]+OCT)*y)
+        if i in KICK and q>0: y=np.arange(q)/sr;m[p:p+q]+=.22*np.exp(-y*11)*np.sin(2*np.pi*(48*y+3*(1-np.exp(-y*30))))
 m=sosfilt(butter(2,3200,fs=sr,output='sos'),m);m/=abs(m).max()
 def put(at,x,g):
     p=int(at*sr);x=x[:max(0,N-p)];fx[p:p+len(x)]+=g*x

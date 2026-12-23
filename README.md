@@ -7,7 +7,7 @@ Makes vertical, narrated, captioned animated Shorts (1080x1920, 30 fps) that ans
 2. Create `episodes/<slug>/` with:
    - `script.json`: title, description, tags, publish_at, sources, `lines` (one narration sentence per scene, 6 to 8 lines, 25 to 40 seconds)
    - `scenes.py`: `from kit import *`, then `scene(c,t,i)` which draws scene `i` at time `t` with cairo, and `GROUP` (a view change happens where the number changes)
-   - `sound.py`: `CHORDS` (4 chords as MIDI notes) and `fx(k)` for sound effects
+   - `sound.py`: `CHORDS` (4 chords as MIDI notes), optional `BAR`, `PAT`, `KICK`, `DEC`, `OCT` (tempo and pattern, so the music differs each time) and `fx(k)` for sound effects
 3. `python3 make.py episodes/<slug> voice` writes timing.json. In scenes, `A[i]` is when line i starts and `S[i]` when its scene starts.
 4. `python3 make.py episodes/<slug> stills 0.5 4 9 ...` and look at every scene
 5. `python3 make.py episodes/<slug> render` writes `videos/<slug>.mp4`
