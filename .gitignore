@@ -1,0 +1,8 @@
+models/
+__pycache__/
+*.wav
+episodes/*/part*.mp4
+episodes/*/tmp*.mp4
+episodes/*/l.txt
+episodes/*/still_*.png
+episodes/*/*.jpg

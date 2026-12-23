@@ -1,0 +1,23 @@
+# Topic backlog (remove a line when used; add new popular questions when under 10 remain)
+- Can turbulence bring down a plane? (wings flex, load testing)
+- Can someone open the door mid-flight? (plug doors, cabin pressure)
+- Why do they dim the cabin lights for landing?
+- What is the tiny hole in the airplane window?
+- Why do planes leave white trails in the sky?
+- Why do your ears pop on a plane?
+- Why do jets cruise around 35,000 feet?
+- How does such a heavy plane stay up?
+- Why must window shades be open for takeoff and landing?
+- What are the dings you hear in the cabin?
+- Where does the toilet waste go?
+- Why do planes dump fuel?
+- What do the lights on the wingtips mean?
+- How do pilots land in thick fog?
+- Do pilots and copilots eat different meals?
+- Why do planes fly curved routes on the map?
+- What is the spiral on a jet engine for?
+- How do planes stop so fast after landing? (spoilers, reversers, brakes)
+- Why do flights west take longer than flights east?
+- What does autopilot really do?
+- Why are runways numbered the way they are?
+- How is a black box found? (it is orange)
