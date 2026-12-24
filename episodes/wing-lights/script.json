@@ -1,0 +1,25 @@
+{
+ "title": "Red and Green Lights in the Sky? Here's the Secret Code #shorts",
+ "description": "A plane's red, green and white lights tell you which way it's headed. Learn to read them in under a minute.",
+ "tags": ["aviation", "airplane", "navigation lights", "plane spotting", "night sky"],
+ "publish_at": "2026-12-25T15:00:00-05:00",
+ "sources": [
+  "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/12_afh_ch11.pdf",
+  "https://www.aopa.org/news-and-media/all-news/2020/january/flight-training-magazine/what-am-i-nav-lights",
+  "https://www.aopa.org/news-and-media/all-news/2023/june/flight-training-magazine/what-am-i-anticollision-lights",
+  "https://www.law.cornell.edu/cfr/text/14/25.1387",
+  "https://www.law.cornell.edu/cfr/text/14/25.1401",
+  "https://en.wikipedia.org/wiki/Navigation_light"
+ ],
+ "notes": "Coming toward you = red on YOUR right, green on your left (FAA, AOPA, and plain geometry). One hobby site states it backwards. Strobe drawn at about 1 flash a second (rule: 40 to 100 a minute). British Admiralty required red and green sidelights on steam vessels in 1848.",
+ "lines": [
+  "A green light and a red light in the night sky. Is that plane coming at you?",
+  "Planes wear a color code. Red on the left wing, green on the right, white at the back.",
+  "See only red? That's its left side, so it's crossing from right to left.",
+  "See only green? It's going the other way.",
+  "Just a steady white one? It's flying away from you.",
+  "But if you see both, with red on your right, it's coming toward you.",
+  "The idea came from ships, which used red and green back in the 1840s.",
+  "And those bright flashes? They're strobes, so other pilots can spot the plane."
+ ]
+}

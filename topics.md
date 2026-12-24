@@ -8,9 +8,7 @@
 - How does such a heavy plane stay up?
 - Why must window shades be open for takeoff and landing?
 - What are the dings you hear in the cabin?
-- Where does the toilet waste go?
 - Why do planes dump fuel?
-- What do the lights on the wingtips mean?
 - How do pilots land in thick fog?
 - Do pilots and copilots eat different meals?
 - What is the spiral on a jet engine for?

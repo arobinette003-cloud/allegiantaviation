@@ -1,0 +1,25 @@
+{
+ "title": "Where Does an Airplane Toilet Actually Flush To? #shorts",
+ "description": "It isn't dumped in the sky. Here's how thin air does the flushing, and who empties the tank. (Rare leaks can freeze on the outside of a plane, which is where \"blue ice\" stories come from.)",
+ "tags": ["aviation", "airplane", "airplane toilet", "how planes work", "travel facts"],
+ "publish_at": "2026-12-25T19:00:00-05:00",
+ "sources": [
+  "https://www.popsci.com/science/how-do-airplane-toilets-work/",
+  "https://blog.klm.com/this-is-what-happens-to-your-number-two/",
+  "https://www.flightradar24.com/blog/aviation-explainer-series/airplane-toilets/",
+  "https://www.cqu.edu.au/news/863112/what-happens-when-you-flush-a-toilet-on-a-plane",
+  "https://time.com/4726754/how-airplane-toilets-work",
+  "https://www.law.cornell.edu/cfr/text/14/25.841"
+ ],
+ "notes": "Gauges: standard atmosphere gives about 3.5 psi at 35,000 ft and about 10.9 psi at 8,000 ft, the highest cabin altitude allowed in normal operation (14 CFR 25.841). On the ground a pump makes the suction (PopSci).",
+ "lines": [
+  "You flush a toilet at 35,000 feet. Where does it all go?",
+  "It isn't dumped into the sky. That's a myth.",
+  "Up here, the air outside is much thinner than the air in the cabin.",
+  "So when you flush, a valve opens, and that pressure difference sucks everything down a pipe.",
+  "It only takes a small rinse of water.",
+  "It all ends up in sealed tanks, often at the back of the plane.",
+  "After landing, a special truck hooks up a hose and empties them.",
+  "And no, the pilots don't have a secret drop button."
+ ]
+}
