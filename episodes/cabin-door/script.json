@@ -1,0 +1,29 @@
+{
+ "title": "Could Someone Open the Plane Door Mid-Flight? #shorts",
+ "description": "At cruising altitude, the air inside the cabin holds the door shut with more than 20,000 pounds of force. Here's how that works.",
+ "tags": [
+  "aviation",
+  "airplane",
+  "airplane door",
+  "cabin pressure",
+  "how planes work"
+ ],
+ "publish_at": "2026-12-26T19:00:00-05:00",
+ "sources": [
+  "https://askthepilot.com/opening-doors-in-flight/",
+  "https://www.livescience.com/59750-can-you-open-plane-door-midflight.html",
+  "https://fortune.com/2017/07/25/can-airplane-doors-open-mid-flight/",
+  "https://www.law.cornell.edu/cfr/text/14/25.783"
+ ],
+ "notes": "Claims are limited to cruising altitude. Live Science: 74 x 42 in door, about 23,700 lb. Fortune: 8 psi, more than 24,000 lb, about six cars. National Geographic's 'something like a thousand pounds' is an outlier that doesn't fit its own pressure and a real door's area, so it isn't used. 'Most' doors move inward first (Patrick Smith: almost all). Cockpit warning: 14 CFR 25.783(e).",
+ "lines": [
+  "Could someone open the plane door at 35,000 feet?",
+  "Nope. The air in the cabin is holding it shut.",
+  "Up there, it pushes out on every square inch of the door with up to eight pounds of force.",
+  "Add up the whole door, and that's more than 20,000 pounds.",
+  "Picture about six cars, all pressing on one door.",
+  "And most airliner doors have to move inward first. So the pressure jams them into the frame, like a plug in a drain.",
+  "Rules also require a cockpit warning if a door isn't fully locked.",
+  "So at cruising altitude, nobody is strong enough. Not even close."
+ ]
+}

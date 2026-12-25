@@ -1,0 +1,29 @@
+{
+ "title": "Why Do Runways Have Giant Numbers? It's a Hidden Compass #shorts",
+ "description": "That big 27 isn't a count. It tells pilots which way the runway points, and sometimes the number has to be repainted because magnetic north moves.",
+ "tags": [
+  "aviation",
+  "airport",
+  "runway numbers",
+  "how airports work",
+  "travel facts"
+ ],
+ "publish_at": "2026-12-26T15:00:00-05:00",
+ "sources": [
+  "https://www.ncei.noaa.gov/news/airport-runway-names-shift-magnetic-field",
+  "https://cires.colorado.edu/news/airport-runway-names-shift-earths-magnetic-field",
+  "https://pilotinstitute.com/runway-numbers/",
+  "https://www.flyingmag.com/why-do-runways-get-renumbered/"
+ ],
+ "notes": "US runways drop the leading zero (9, not 09). Fairbanks 1L-19R became 2L-20R in 2009 (NOAA, CIRES). Compass drift is drawn exaggerated and labelled so.",
+ "lines": [
+  "Why does this runway say 27? It's not the twenty-seventh runway.",
+  "It's a compass heading. Planes landing here point west, about 270 degrees. Drop the zero.",
+  "Land from the other end and you face east. That's 90 degrees, so it says nine.",
+  "The two ends are always 18 apart, because they're half a circle apart.",
+  "Side by side runways add a letter: left, center, or right.",
+  "But magnetic north slowly drifts, so some runways need new numbers.",
+  "In 2009, Fairbanks, Alaska changed runway 1 left to 2 left.",
+  "So read the number, and you'll know which way you're headed."
+ ]
+}

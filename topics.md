@@ -1,6 +1,5 @@
 # Topic backlog (remove a line when used; add new popular questions when under 10 remain)
 - Can turbulence bring down a plane? (wings flex, load testing)
-- Can someone open the door mid-flight? (plug doors, cabin pressure)
 - Why do they dim the cabin lights for landing?
 - What is the tiny hole in the airplane window?
 - Why do planes leave white trails in the sky?
@@ -15,5 +14,4 @@
 - How do planes stop so fast after landing? (spoilers, reversers, brakes)
 - Why do flights west take longer than flights east?
 - What does autopilot really do?
-- Why are runways numbered the way they are?
 - How is a black box found? (it is orange)
