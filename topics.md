@@ -10,8 +10,6 @@
 - Why do planes dump fuel?
 - How do pilots land in thick fog?
 - Do pilots and copilots eat different meals?
-- What is the spiral on a jet engine for?
 - How do planes stop so fast after landing? (spoilers, reversers, brakes)
 - Why do flights west take longer than flights east?
 - What does autopilot really do?
-- How is a black box found? (it is orange)

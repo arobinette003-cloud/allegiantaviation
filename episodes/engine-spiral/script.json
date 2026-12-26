@@ -1,0 +1,30 @@
+{
+ "title": "Why Is There a Spiral Inside a Jet Engine? #shorts",
+ "description": "That white swirl isn't decoration. It tells ground crews which engine is running, so they know to stay back.",
+ "tags": [
+  "aviation",
+  "jet engine",
+  "airplane",
+  "engine spiral",
+  "how planes work"
+ ],
+ "publish_at": "2026-12-27T15:00:00-05:00",
+ "sources": [
+  "https://aerosavvy.com/aircraft-engine-spirals/",
+  "https://blog.klm.com/whats-that-comma-doing-in-that-engine/",
+  "https://www.safran-group.com/news/all-about-comma-sign-aircraft-engines-2017-11-23.md",
+  "https://aerospaceweb.org/question/propulsion/q0233a.shtml",
+  "https://www.boeing.com/resources/boeingdotcom/commercial/airports/faqs/enginehazardareas.pdf"
+ ],
+ "notes": "Danger zone: Boeing Engine Hazard Areas, 737-600/700/800/900 at idle, 10 ft radius from the inlet centre and 4 ft back from the inlet (older 737s 9 ft; Safran says 3 m). Birds: AeroSavvy and KLM call the studies inconclusive, Safran says birds are not the purpose.",
+ "lines": [
+  "Why is there a spiral painted inside a jet engine?",
+  "It's not decoration. It's a warning for people on the ground.",
+  "When the engine runs, its fan blades blur until you can almost see right through them.",
+  "And on a noisy ramp, with ear protection on, it's hard to tell which engine is running.",
+  "But a spinning spiral catches your eye. It says: this one's on. Stay back.",
+  "Even at idle, the danger zone on many 737s reaches about ten feet from the engine.",
+  "Does it scare birds away, too? Some people think so, but studies haven't proven it.",
+  "And not every engine has one. So next time you board, look for the swirl."
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "title": "Why Is a Plane's Black Box Actually Bright Orange? #shorts",
+ "description": "The black box isn't black, and that's on purpose. Here's how flight recorders are built to be found, even underwater.",
+ "tags": [
+  "aviation",
+  "black box",
+  "flight recorder",
+  "airplane",
+  "how planes work"
+ ],
+ "publish_at": "2026-12-27T19:00:00-05:00",
+ "sources": [
+  "https://www.ntsb.gov/news/Pages/CVR_FDR.aspx",
+  "https://www.atsb.gov.au/node/2244",
+  "https://www.npr.org/sections/thetwo-way/2014/03/11/289189214/what-would-it-take-to-destroy-a-black-box",
+  "https://skybrary.aero/articles/underwater-locator-beacon-ulb",
+  "https://www.ncbi.nlm.nih.gov/books/NBK10924/"
+ ],
+ "notes": "Fire test 1,100 C (about 2,000 F): NTSB, ATSB, NPR; duration differs (30 vs 60 min) so it is left out. Beacon 37.5 kHz, one pulse a second, at least 30 days (SKYbrary; newer ones 90). No accidents mentioned.",
+ "lines": [
+  "Why is a plane's black box actually bright orange?",
+  "So it stands out. It's made to be found.",
+  "Most airliners carry two recorders. One captures sound in the cockpit. The other logs data, like altitude, airspeed, and heading.",
+  "They usually ride near the tail, the part most likely to survive a crash.",
+  "The memory inside is protected against fires of around 2,000 degrees Fahrenheit.",
+  "And if it ends up underwater, a beacon starts pinging, once every second.",
+  "You can't hear it. The pitch is too high for human ears. But search teams can pick it up, for at least 30 days.",
+  "So, black box? That's just the nickname."
+ ]
+}
