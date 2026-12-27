@@ -2,7 +2,6 @@
 - Can turbulence bring down a plane? (wings flex, load testing)
 - Why do they dim the cabin lights for landing?
 - What is the tiny hole in the airplane window?
-- Why do planes leave white trails in the sky?
 - Why do jets cruise around 35,000 feet?
 - How does such a heavy plane stay up?
 - Why must window shades be open for takeoff and landing?
@@ -10,6 +9,5 @@
 - Why do planes dump fuel?
 - How do pilots land in thick fog?
 - Do pilots and copilots eat different meals?
-- How do planes stop so fast after landing? (spoilers, reversers, brakes)
 - Why do flights west take longer than flights east?
 - What does autopilot really do?

@@ -1,0 +1,31 @@
+{
+ "title": "How Does a Jet Landing at 160 MPH Stop in Time? #shorts",
+ "description": "Spoilers, brakes and reverse thrust: the three things that slow an airliner after touchdown, and which one does most of the work.",
+ "tags": [
+  "aviation",
+  "airplane landing",
+  "thrust reversers",
+  "spoilers",
+  "how planes work"
+ ],
+ "publish_at": "2026-12-28T19:00:00-05:00",
+ "sources": [
+  "https://aerosavvy.com/how-to-stop-an-airliner/",
+  "https://thepointsguy.com/guide/how-do-aircraft-brakes-work",
+  "https://www.smithsonianmag.com/air-space-magazine/how-things-work-stopping-the-a380-27549065/",
+  "https://www.aopa.org/news-and-media/all-news/2009/july/pilot/turbine-pilot-whoa-hoss",
+  "https://skybrary.aero/index.php/Deceleration_on_the_Runway",
+  "https://flightsafety.org/?p=9657"
+ ],
+ "notes": "Landing speed 160-170 mph: AeroSavvy (retired 767 captain). Brakes do most of the work: Smithsonian (A380), The Points Guy (airline pilot Charlie Page), AeroSavvy; AOPA says spoilers and brakes matter most on dry runways and reversers pick up the slack on slick ones. The on-screen speed readout is an illustration.",
+ "lines": [
+  "This jet is landing at about 160 miles an hour. How does it stop before the runway ends?",
+  "The moment it touches down, panels pop up on the wings. They're called spoilers.",
+  "They kill the lift, so the plane's weight settles onto its wheels.",
+  "Now the brakes can bite. On a dry runway, they do most of the work.",
+  "Anti-skid keeps the wheels from locking up, a lot like ABS in your car.",
+  "And that roar? Reverse thrust. The engine isn't running backwards. It's sending some of its air forward.",
+  "On a slick runway, that push really helps, because the tires have less grip.",
+  "So when you lean into your seatbelt, that's all three, working at once."
+ ]
+}

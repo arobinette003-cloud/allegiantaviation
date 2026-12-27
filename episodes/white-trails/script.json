@@ -1,0 +1,28 @@
+{
+ "title": "Why Do Planes Leave White Trails? It's Not Smoke #shorts",
+ "description": "Those white lines are clouds of ice crystals. Here's how a jet makes one, and why some vanish in minutes while others last for hours.",
+ "tags": [
+  "aviation",
+  "contrails",
+  "airplane",
+  "clouds",
+  "how planes work"
+ ],
+ "publish_at": "2026-12-28T15:00:00-05:00",
+ "sources": [
+  "https://www.faa.gov/contrails/fact-sheet",
+  "https://www.epa.gov/contrails",
+  "https://www.globe.gov/web/s-cool/home/observation-and-reporting/contrails/the-science-of-contrails"
+ ],
+ "notes": "FAA/EPA/NOAA fact sheet: exhaust about 28% water vapor; air at those levels as cold as -70 F; evaporates within minutes in low humidity, persists for hours in high humidity, can spread into contrail cirrus. GLOBE (NASA-sponsored): always ice particles, usually above 8 km.",
+ "lines": [
+  "Why does one plane draw a white line across the sky, while another leaves nothing?",
+  "It's not smoke. It's a cloud, and the plane helped make it.",
+  "Burning jet fuel makes water vapor. It blasts out the back, along with tiny specks of soot.",
+  "And way up there, the air can be as cold as seventy below zero.",
+  "So the vapor clings to those specks, and freezes into ice crystals.",
+  "In dry air, that ice can vanish within minutes.",
+  "But in humid air, it can last for hours, and even spread into wispy clouds.",
+  "So a long white trail is a clue: the air up there is cold and humid."
+ ]
+}
