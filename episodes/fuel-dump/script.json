@@ -1,0 +1,32 @@
+{
+ "title": "Why Would a Plane Dump Tons of Fuel Into the Sky? #shorts",
+ "description": "It's not a leak. Here's why big jets sometimes release fuel in flight, where it goes, and what smaller jets do instead.",
+ "tags": [
+  "aviation",
+  "fuel dumping",
+  "airplane",
+  "boeing 747",
+  "how planes work"
+ ],
+ "publish_at": "2026-12-29T15:00:00-05:00",
+ "sources": [
+  "https://www.flightradar24.com/blog/aviation-explainer-series/why-do-airplanes-dump-fuel/",
+  "https://aerospaceweb.org/question/planes/q0245b.shtml",
+  "https://www.faa.gov/air_traffic/publications/atpubs/atc_html/chap9_section_4.html",
+  "https://flyawaysimulation.com/ask/answers/boeing-747-maximum-landing-weight/",
+  "https://aerocorner.com/blog/how-much-fuel-does-a-747-hold/",
+  "https://www.flightradar24.com/blog/aviation-explainer-series/overweight-landings/",
+  "https://www.slashgear.com/1835298/planes-dump-fuel-before-landing/"
+ ],
+ "notes": "747-400: max takeoff 875,000 lb, max landing 630,000 lb (Flyaway Simulation, AeroCorner citing Boeing), gap 245,000 lb. 60 cars = 4,000 lb each. Rate: 1-2 tons a minute for a 747 (AeroCorner), a few tons a minute (Flightradar24). Most fuel vaporizes: Aerospaceweb, Flightradar24. 737 has no dump system: Flightradar24, SlashGear. Landing heavy is allowed when needed and is followed by an inspection.",
+ "lines": [
+  "That's jet fuel, pouring out of a plane. On purpose. Why?",
+  "Big jets can take off much heavier than they're meant to land.",
+  "On some 747s, that gap is up to 245,000 pounds. Normally, it burns that fuel on the way.",
+  "But if it has to turn back early, it's still over the landing limit.",
+  "So valves open, and fuel streams from the wings, a ton or more a minute.",
+  "They do it up high if they can, so most of it turns to vapor on the way down.",
+  "Smaller jets, like the 737, can't dump. They circle to burn fuel, or land heavy.",
+  "So it's not a leak. It's a diet."
+ ]
+}

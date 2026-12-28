@@ -6,8 +6,6 @@
 - How does such a heavy plane stay up?
 - Why must window shades be open for takeoff and landing?
 - What are the dings you hear in the cabin?
-- Why do planes dump fuel?
 - How do pilots land in thick fog?
 - Do pilots and copilots eat different meals?
-- Why do flights west take longer than flights east?
 - What does autopilot really do?
