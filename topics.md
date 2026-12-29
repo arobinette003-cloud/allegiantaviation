@@ -1,6 +1,4 @@
 # Topic backlog (remove a line when used; add new popular questions when under 10 remain)
-- Can turbulence bring down a plane? (wings flex, load testing)
-- Why do they dim the cabin lights for landing?
 - What is the tiny hole in the airplane window?
 - Why do jets cruise around 35,000 feet?
 - How does such a heavy plane stay up?
@@ -9,3 +7,8 @@
 - How do pilots land in thick fog?
 - Do pilots and copilots eat different meals?
 - What does autopilot really do?
+- Why do wings have bent-up tips? (winglets)
+- Why are most airliners painted white?
+- Can a plane fly with one engine? (ETOPS, twin jets over oceans)
+- Where do the oxygen masks get their oxygen?
+- Why does airplane food taste different?
