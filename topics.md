@@ -7,8 +7,6 @@
 - How do pilots land in thick fog?
 - Do pilots and copilots eat different meals?
 - What does autopilot really do?
-- Why do wings have bent-up tips? (winglets)
 - Why are most airliners painted white?
 - Can a plane fly with one engine? (ETOPS, twin jets over oceans)
-- Where do the oxygen masks get their oxygen?
 - Why does airplane food taste different?

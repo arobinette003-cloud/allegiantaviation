@@ -1,0 +1,31 @@
+{
+ "title": "Why Are Airplane Wing Tips Bent Up? #shorts",
+ "description": "That bent-up wing tip is called a winglet, and it fights a sideways tornado you can't see. Here's how it works and how much fuel it can save.",
+ "tags": [
+  "aviation",
+  "winglets",
+  "airplane wing",
+  "aerodynamics",
+  "how planes work"
+ ],
+ "publish_at": "2026-12-31T19:00:00-05:00",
+ "sources": [
+  "https://spinoff.nasa.gov/node/10666",
+  "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets",
+  "https://www.smithsonianmag.com/air-space-magazine/how-things-work-winglets-2468375/",
+  "https://www.nationalacademies.org/read/11839/page/18",
+  "https://ntrs.nasa.gov/citations/20110000748",
+  "https://engineerfix.com/how-many-gallons-does-a-fuel-tanker-hold/"
+ ],
+ "notes": "20 percent = induced drag only (NASA Spinoff, KC-135 flight tests, photo caption 1979-80), so the line says 'that kind of drag'. 100,000 gallons per year: typical Southwest 737-700 per NASA Spinoff; the National Academies report projected up to 130,000 for a 737-800. 11 trucks assumes about 9,000 gallons per tanker trailer (common listed trailer size). Longer span also works but is limited by gates and structure (NASA Spinoff, Smithsonian, National Academies). Vortices are drawn oversized.",
+ "lines": [
+  "Look out at the wing. Why is the tip bent up like that?",
+  "Under the wing, air pressure is high. On top, it's lower.",
+  "So at the tip, air slips around the edge and spins into a sideways tornado.",
+  "That swirl pulls back on the plane, and it burns more fuel.",
+  "The bent tip is a winglet. It gets in the way, so the swirl gets weaker.",
+  "In NASA flight tests, winglets cut that kind of drag by about 20 percent.",
+  "One airline's 737s each saved around 100,000 gallons of fuel a year.",
+  "A longer wing helps too, but it still has to fit at the gate."
+ ]
+}
