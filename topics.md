@@ -7,6 +7,9 @@
 - How do pilots land in thick fog?
 - Do pilots and copilots eat different meals?
 - What does autopilot really do?
-- Why are most airliners painted white?
 - Can a plane fly with one engine? (ETOPS, twin jets over oceans)
-- Why does airplane food taste different?
+- Why are airplane windows round?
+- Can a big airliner fly itself upside down or do a loop? (hedge: history of test rolls)
+- What is the loud barking noise under an Airbus before departure?
+- Why do you have to put your phone in airplane mode?
+- What is the little triangle sticker above some plane windows?
