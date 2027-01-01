@@ -19,7 +19,7 @@ def fx(k):
     y=np.arange(int(1.5*sr))/sr;put(A[4]+2.3,np.sin(2*np.pi*(260*y-70*y*y))*np.exp(-y*1.4)*np.minimum(1,y/.05),.10);put(A[4]+4.7,tone(208,.5,6),.15)
     put(A[5]+.55,bark(.45),.17)
     for a in np.arange(1.1,3.5,.16): put(A[5]+a,tone(300+110*(a-1.1),.07,35),.05)
-    put(A[6],bark(.8),.09);put(A[6]+2.15,bark(.6),.09)
+    put(A[6],bark(.8),.09);put(A[6]+2.45,bark(.6),.09)
     for a in(3.47,3.97,4.42): put(A[6]+a,bark(.26),.15)
     put(A[7]+.15,nz(.12,700,4000,26),.14);put(A[7]+.8,thud(),.4);put(A[7]+1.7,tone(587,.8,5),.1);put(A[7]+1.85,tone(740,.8,5),.1);put(A[7]+2.0,tone(880,1.0,4),.1)
     for i in range(1,8): put(A[i]-.3,whoosh(),.06)

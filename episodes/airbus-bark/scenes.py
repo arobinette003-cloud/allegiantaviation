@@ -176,11 +176,11 @@ def s5(c,t):
             u=(t*1.5+j/3)%1;arr(c,300+u*330,800,130,0,RED,math.sin(math.pi*u),24)
     v=.2+.66*ez((k-1.2)/2.0);gauge(c,175,590,125,.88-.05*ez((k-.7)/.5)+.012*math.sin(t*20)*run,GR,'GREEN');gauge(c,905,590,125,v,YE,'YELLOW')
     label(c,'STRONG SIDE HELPS WEAK SIDE',540,330,60,(k-1.1)/.2);label(c,'PRESSURE MOVES. THE FLUID NEVER MIXES.',540,1230,42,(k-1.9)/.2);woof(c,540,560,.72,k-.55,-.06,.6);vign(c,.5);grain(c,t)
-ON=((-.3,.85),(2.15,2.75),(3.47,3.75),(3.97,4.23),(4.42,4.7));
+ON=((-.3,.85),(2.45,3.12),(3.47,3.75),(3.97,4.23),(4.42,4.7));
 def sim():
     v,o=.3,[]
     for i in range(700):
-        x=i*.01-.5;on_=any(a<=x<b for a,b in ON);v+=.01*(.58 if on_ and x<3 else 1.15 if on_ else -.40 if x<3 else -.95);v=min(.97,max(.15,v));o.append((x,v,on_))
+        x=i*.01-.5;on_=any(a<=x<b for a,b in ON);v+=.01*(.58 if on_ and x<3.2 else 1.15 if on_ else -.30 if x<3.2 else -.95);v=min(.97,max(.15,v));o.append((x,v,on_))
     return o
 SIM=sim()
 def s6(c,t):   # lie-detector style strip chart
