@@ -1,0 +1,29 @@
+{
+ "title": "How Do Pilots Land When They Can't See the Runway? #shorts",
+ "description": "Two radio beams, a height-measuring radio and, in the thickest fog, an autopilot that can land the jet while the pilots watch every second. Here's how fog landings work.",
+ "tags": [
+  "aviation",
+  "landing in fog",
+  "autoland",
+  "pilot",
+  "how planes work"
+ ],
+ "publish_at": "2027-01-02T15:00:00-05:00",
+ "sources": [
+  "https://www.cathaypacific.com/cx/en_HK/inspiration/cathay-stories/how-we-fly-autoland-systems-on-aircraft.html",
+  "https://migflug.com/jetflights/how-autoland-cat-iii-landing-blind-works/",
+  "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_120-118.pdf",
+  "https://www.flightdeckfriend.com/can-planes-land-in-fog",
+  "https://nats.aero/blog/2022/11/foggy-weather-air-traffic-controllers/"
+ ],
+ "lines": [
+  "Your plane is about to land, and there's nothing but fog. How do pilots find the runway?",
+  "They follow two invisible radio beams sent up from the ground.",
+  "One lines the plane up left and right. The other marks a gentle slope down.",
+  "Normally, if pilots can't see the runway or its lights in time, they climb away.",
+  "But in thick fog, the right jet and a trained crew can let the autopilot land.",
+  "Some can do it seeing just 300 feet ahead. That's a football field.",
+  "It measures height with radio waves, then lifts the nose just before touchdown.",
+  "It's rare, though. Around 99 percent of landings are flown by hand."
+ ]
+}

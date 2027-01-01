@@ -1,0 +1,29 @@
+{
+ "title": "Why Does This Airbus Bark Like a Dog? #shorts",
+ "description": "That woof-woof-woof under the floor of an Airbus A320 is the power transfer unit, a pump that lets one hydraulic system help the other. Here's why it starts and stops.",
+ "tags": [
+  "aviation",
+  "airbus a320",
+  "airplane noises",
+  "barking dog noise",
+  "airplane facts"
+ ],
+ "publish_at": "2027-01-02T19:00:00-05:00",
+ "sources": [
+  "https://askthepilot.com/questionanswers/the-barking-dog-airbus-noises/",
+  "https://thepointsguy.com/airline/why-airbus-planes-sometimes-bark",
+  "https://aerospaceglobalnews.com/news/airbus-ptu-barking-dog-noise/",
+  "https://avgeekery.com/airbus-a320-sounds-like-a-barking-dog/",
+  "https://en.wikipedia.org/wiki/Power_transfer_unit"
+ ],
+ "lines": [
+  "You're sitting on an Airbus, and something under the floor starts barking. What is that?",
+  "It's not a dog in the cargo hold. It's a machine called the power transfer unit.",
+  "Jets use high-pressure fluid to move heavy parts, like landing gear, brakes and flaps.",
+  "Two of those systems on this Airbus are called green and yellow.",
+  "To save fuel, pilots often taxi on one engine, so one side can run low on pressure.",
+  "Then the unit kicks in, and the strong side pumps up the weak side.",
+  "Pressure rises, it stops. Pressure drops, it starts again. Woof. Woof. Woof.",
+  "So that bark is normal. It's one half of the plane helping the other."
+ ]
+}
