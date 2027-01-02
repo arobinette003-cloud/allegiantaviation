@@ -9,7 +9,6 @@
 - Kalachi, Kazakhstan, 2013: the village that falls asleep
 - Salem-era Connecticut, May 1780: New England's Dark Day
 - London, February 1814: the last frost fair, ice breaks
-- Krakatoa, August 1883: the loudest sound
 - Mary Celeste, Atlantic, December 1872
 - Aral Sea, Uzbekistan: ships in a desert
 - Jatinga, India: birds fall from the sky each autumn
