@@ -144,5 +144,5 @@ def scene(c,t,i):
         z=1-ez((t-E[17]-.1)/.15);room(c,'2a2a2c','151417',1420);cam(c,1+.07*u,540,900);glow(c,540,820,620,'e8c070',.38*z);rect(c,110,420,860,60,'4b3022',11)
         for x in(270,810): oval(c,x,468,15,15,'2a2220',6)
         coat(c,540,472,1.05,.02*math.sin(t*1.5))
-        if z<1: c.set_source_rgba(0,0,0,.93*(1-z));c.rectangle(-500,-500,2200,3000);c.fill();[oval(c,x,y,9,9,'dfe6e0',0) for x0 in(300,540,780) for x,y in((x0-22,760),(x0+22,760))]
+        if z<1: c.set_source_rgba(0,0,0,.93*(1-z));c.rectangle(-500,-500,2200,3000);c.fill()
 def _s(t): return int(t*9)

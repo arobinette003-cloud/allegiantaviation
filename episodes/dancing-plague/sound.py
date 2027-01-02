@@ -22,7 +22,7 @@ def fx(k):
         while t<b: put(t,drum(62 if n%4==0 else 84),g*(1 if n%4==0 else .55));t+=60/132;n+=1
     drums(A[8]+1.5,A[9]-.1,.4);drums(A[9]-.1,A[10],.75);drums(A[10],A[12]+1.4,.3);put(A[12]+1.5,drum(50,1),1);put(A[12]+1.6,whoosh(),.4);put(A[12]+3.0,boom(),.9)
     put(A[4]-.1,bell(110,6),.35);put(A[7]+.9,boom(),.4);put(A[11]+.85,drum(42,.8),.9);put(A[11]+.9,boom(),.5);put(A[13]+2.3,bell(147,5),.35)
-    for a,b,g in((A[17]-.3,E[17]+.45,.65)):
+    for a,b,g in((A[17]-.3,E[17]+.45,.65),):
         t=a
         while t<b: put(t,tap(),g);t+=1/2.2
     put(A[14]+1.35,boom(),.9);put(A[14]+1.35,bell(98,6),.4)
