@@ -1,0 +1,7 @@
+models/
+videos/
+__pycache__/
+*.png
+*.wav
+episodes/*/*.mp4
+l.txt
