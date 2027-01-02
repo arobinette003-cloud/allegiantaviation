@@ -19,6 +19,5 @@ def fx(k):
             n+=1;a+=st
     box(A[8],A[10]-.4,.09,.62);box(A[13],A[14]-.3,.09,.62);box(A[16]+2,A[17]+3,.08,.75)
     put(A[10]+1.1,boom(),.8);put(A[11],bell(92,6),.3);put(A[11]+2.2,boom(),.8);put(A[12]+.4,riser(2),.25);put(A[13]+1.2,bell(196,5),.3)
-    for j in range(3): put(A[14]+1.95+j*.75,drum(58,.6),.95);put(A[14]+1.97+j*.75,tap(),.4)
-    for j in range(5): put(A[14]+.5+j*.3,tap(),.14)
-    put(A[15]+1.45,boom(),.9);put(A[15]+1.45,bell(98,6),.4);put(A[16]-.3,riser(1.9),.5);put(A[16]+1.7,boom(),.9);put(E[17]+.15,boom(),.9);put(E[17]+.15,bell(78,4),.5)
+    for j in range(34): put(A[14]+.4+j*.14,tap(),.05*(1+j%3))
+    put(A[15]+2.3,whoosh(),.3);put(A[15]+4,boom(),.9);put(A[15]+4,bell(98,6),.4);put(A[16]-.3,riser(1.9),.5);put(A[16]+1.7,boom(),.9);put(E[17]+.15,boom(),.9);put(E[17]+.15,bell(78,4),.5)

@@ -1,27 +1,101 @@
 {
  "title": "The Town That Couldn't Stop Dancing",
- "place": "Strasbourg", "country": "France", "date": "July 1518",
- "caption": "In July 1518, a street in Strasbourg started dancing and couldn't stop. You're a made-up character, but the dancing plague really happened. Where should you wake up next?\n\n#creepy #history #darkhistory #scarystories #storytime",
- "sources": ["https://publicdomainreview.org/essay/the-dancing-plague-of-1518/","https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania","https://www.history.com/articles/what-was-the-dancing-plague-of-1518","https://www.popsci.com/science/dancing-plague-medieval-strasbourg/"],
- "voice": "am_onyx", "speed": 0.98,
+ "place": "Strasbourg",
+ "country": "France",
+ "date": "July 1518",
+ "caption": "True story: in July 1518, a woman in Strasbourg started dancing and couldn't stop. Within a month, around 400 people had reportedly joined her. What do you think caused it?\n\n#truestory #creepy #history #darkhistory #mystery",
+ "sources": [
+  "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+  "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+  "https://www.history.com/news/what-was-the-dancing-plague-of-1518",
+  "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania"
+ ],
+ "voice": "am_onyx",
+ "speed": 0.98,
  "lines": [
   "Where, and when, do you wake up tonight?",
   "Strasbourg. July, 1518.",
-  "You're nine years old, and your neighbor is dancing in the street.",
-  "There's no music. And she isn't smiling.",
-  "When it gets dark, she's still dancing. There are red stains on her shoes.",
-  "In the morning, she starts again.",
-  "Within days, more than thirty people are dancing with her.",
-  "Your father says their blood is too hot. The doctors want them to dance it out.",
-  "So the city builds a stage, and pays musicians to keep them going.",
+  "You're standing in a narrow street. A woman named Frau Troffea begins to dance.",
+  "There's no music. And she doesn't stop.",
+  "She dances for hours, until it's dark, and she collapses.",
+  "In the morning, she gets up, and starts again.",
+  "Within days, more than thirty people are dancing too.",
+  "The city's doctors blame overheated blood. Their cure? Keep dancing.",
+  "So the city sets up stages, and pays musicians to keep them going.",
   "It makes everything worse.",
-  "Now there are hundreds. You can hear their feet from your bed.",
-  "One of them falls down, and doesn't get up. The drums don't stop.",
-  "Then one night, at dinner, you hear tapping. It's coming from under the table.",
-  "You tell your father to stop. He looks at you and says: I'm trying.",
-  "You aren't real. But the dancing plague was.",
-  "In 1518, around 400 people were caught in it. Some reportedly danced until they died.",
-  "Five hundred years later, nobody knows for certain why it started.",
+  "Within a month, a local chronicle says, four hundred people are caught in it.",
+  "They collapse in the street. Some reportedly never get up.",
+  "So the city does the opposite. It tears down the stages, and bans the music.",
+  "Then it sends the dancers to a mountain shrine, where priests put red shoes on their feet.",
+  "This is not a legend. It really happened.",
+  "It's in the city's own records. But nobody wrote down, for certain, how many people died.",
+  "Five hundred years later, nobody knows for sure why it started.",
   "So check your foot. Is it moving?"
+ ],
+ "facts": [
+  {
+   "line": "Strasbourg. July, 1518.",
+   "source": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+  },
+  {
+   "line": "You're standing in a narrow street. A woman named Frau Troffea begins to dance.",
+   "source": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+  },
+  {
+   "line": "There's no music. And she doesn't stop.",
+   "source": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+  },
+  {
+   "line": "She dances for hours, until it's dark, and she collapses.",
+   "source": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+  },
+  {
+   "line": "In the morning, she gets up, and starts again.",
+   "source": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+  },
+  {
+   "line": "Within days, more than thirty people are dancing too.",
+   "source": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+  },
+  {
+   "line": "The city's doctors blame overheated blood. Their cure? Keep dancing.",
+   "source": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+  },
+  {
+   "line": "So the city sets up stages, and pays musicians to keep them going.",
+   "source": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+  },
+  {
+   "line": "It makes everything worse.",
+   "source": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+  },
+  {
+   "line": "Within a month, a local chronicle says, four hundred people are caught in it.",
+   "source": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+  },
+  {
+   "line": "They collapse in the street. Some reportedly never get up.",
+   "source": "https://www.history.com/news/what-was-the-dancing-plague-of-1518"
+  },
+  {
+   "line": "So the city does the opposite. It tears down the stages, and bans the music.",
+   "source": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+  },
+  {
+   "line": "Then it sends the dancers to a mountain shrine, where priests put red shoes on their feet.",
+   "source": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+  },
+  {
+   "line": "This is not a legend. It really happened.",
+   "source": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+  },
+  {
+   "line": "It's in the city's own records. But nobody wrote down, for certain, how many people died.",
+   "source": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+  },
+  {
+   "line": "Five hundred years later, nobody knows for sure why it started.",
+   "source": "https://www.history.com/news/what-was-the-dancing-plague-of-1518"
+  }
  ]
 }

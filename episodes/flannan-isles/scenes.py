@@ -86,7 +86,7 @@ def scene(c,t,i):
         poly(c,[(500,880),(580,880),(570,720),(510,720)],'e9e0c6',8);z=(t*.8)%2;line(c,[(400+z*160,470),(440+z*160,560),(430+z*160,680)],18,'ffffff',.6)
         text(c,'READY TO LIGHT',540,290,92,'f3ead8','Special Elite',ez((q-2.0)/.25))
     elif i==9:
-        room(c,'33302f','1c1a1c',1420);k=ez((q-1.3)/1.4);cam(c,1+.28*k,540+230*k,900);rect(c,110,500,860,60,'4b3022',11)
+        room(c,'33302f','1c1a1c',1420);k=ez((q-1.0)/1.2);cam(c,1+.28*k,540+230*k,900);rect(c,110,500,860,60,'4b3022',11)
         glow(c,790,800,520,'e8c070',.35*k)
         for x in(290,540): oval(c,x,548,15,15,'2a2220',6);line(c,[(x-90,600),(x-110,800),(x-120,1060)],4,'000000',.3);line(c,[(x+90,600),(x+110,800),(x+120,1060)],4,'000000',.3)
         coat(c,790,552,.92,.025*math.sin(t*1.5))
@@ -115,18 +115,22 @@ def scene(c,t,i):
     elif i==13:
         sky(c,'050810','101c2c','1b2b3a');stars(c,t,50);k=ez((q-1.2)/.5);cam(c,1+.05*u,540,900);rock(c,t,540,1150,1.2,lit=k);sea(c,t,1120,'1c3040','060c14',rows=6)
     elif i==14:
-        if q<1.6:
-            room(c,'1e2634','12151c',1240,(700,300,220,260));cam(c,1+.05*u);rect(c,-40,900,120,760,'3b2618',12);poly(c,[(60,1130),(620,1090),(650,1290),(60,1330)],'b9b4a6',12);head(c,350,1030,.85,**{**YOU,'hair':'short'},lid=0,look=(.8,-.2),mouth='flat',tilt=-.12);poly(c,[(40,1230),(1140,1200),(1140,2060),(40,2060)],'46505c',12)
-        else:
-            k=(q-1.6);c.set_source_rgba(*hx('0a0c12'));c.paint();cam(c,1+.03*k,540,900);glow(c,540,420,760,'8f9a88',.4)
-            for n in range(9): y=560+n*150;w=230+n*62;poly(c,[(540-w,y),(540+w,y),(540+w+34,y+104),(540-w-34,y+104)],mix('5a5a56','0a0c12',n/10),10)
-            for n in range(3):
-                m=ez((k-.35-n*.75)/.12)
-                if m>0: c.save();c.push_group();figure(c,(540,350,735)[n],(770,930,1000)[n],(.62,.72,.76)[n],top='0c0d13',legs='0c0d13',skin='2a2c34',hair='hat' if n!=1 else 'short',cap='0c0d13',hc='0c0d13',lid=0,mouth='flat');c.pop_group_to_source();c.paint_with_alpha(m);c.restore()
+        room(c,'3a332c','221a16',1240,(640,300,240,280));cam(c,1+.07*u,540,1000);glow(c,250,900,760,'e8b050',.4);poly(c,[(-80,1060),(1160,1060),(1240,1960),(-160,1960)],'5a3c26',13)
+        rect(c,130,890,90,180,'b08a3a',9);c.new_path();c.move_to(120,890);c.line_to(145,720);c.line_to(205,720);c.line_to(230,890);c.close_path();ink(c,'fff0c0',9);glow(c,175,810,260,'ffd880',.6)
+        c.save();c.translate(560,1090);c.rotate(-.04);poly(c,[(-270,-70),(250,-70),(310,560),(-310,560)],'eee4c8',11);n=12;K=(q-.3)/4.6;r=random.Random(7)
+        for m in range(n):
+            g=max(0,min(1,K*n-m));y=-20+m*44
+            if 4<=m<=6: continue
+            w=r.uniform(400,470)
+            if g>0: line(c,[(-235+v*w*g/16,y+r.uniform(-6,6)) for v in range(17)],5,'26304a')
+            if 0<g<1: px,py=-235+w*g,y
+        m=min(n-1,int(max(0,K)*n));g=max(0,min(1,K*n-m));px,py=-235+430*g,-20+m*44
+        c.save();c.translate(px,py);c.rotate(.5+.05*math.sin(t*19));poly(c,[(0,0),(-9,-36),(-9,-230),(9,-230),(9,-36)],'2a2220',7);c.restore()
+        c.restore()
     elif i==15:
-        c.set_source_rgba(*hx('04070a'));c.paint();m=ez((q-1.45)/.15);text(c,'footsteps',540,760,110,'8a8f90','Special Elite',1-.55*m)
-        if q>.9: z=ez((q-.9)/.2);line(c,[(230,728),(540,722),(230+620*z,726)] if z>.5 else [(230,728),(300,726),(230+620*z,726)],12,'e8442c')
-        text(c,'THE REST IS REAL',540,960,112*(1.15-.15*m),'e8442c','Special Elite',m)
+        c.set_source_rgba(*hx('04070a'));c.paint();m=ez((q-4.0)/.15);text(c,'the overturned chair',540,760,92,'8a8f90','Special Elite',1-.55*m)
+        if q>2.3: z=ez((q-2.3)/.25);line(c,[(60,728),(540,724),(60+960*z,726)] if z>.5 else [(60,728),(64,727),(60+960*z,726)],12,'e8442c')
+        text(c,'ON THE RECORD',540,960,112*(1.15-.15*m),'e8442c','Special Elite',m)
     elif i==16:
         sky(c,'1a2630','4c5c62','6c7872')
         if q<2.2:
@@ -135,7 +139,7 @@ def scene(c,t,i):
             r=random.Random(_s(t))
             for _ in range(26): oval(c,r.uniform(200,680),hh+r.uniform(-20,260),r.uniform(8,26),r.uniform(8,22),'dfe9e8',5)
             sea(c,t,1330,rows=4);rain(c,t,.4)
-        else: k=q-2.2;fog(c,t,860,.3);sea(c,t,900,amp=12,rows=7,sp=.5);c.save();c.translate(540+30*math.sin(t*.7),1180+10*math.sin(t*1.1));c.rotate(.1*math.sin(t));oval(c,0,20,190,44,'26354a',11);c.new_path();blob(c,[(-110,10),(-96,-84),(0,-104),(100,-80),(110,10)],False);c.close_path();ink(c,'34465e',11);c.restore()
+        else: k=q-2.2;fog(c,t,860,.3);sea(c,t,900,amp=12,rows=7,sp=.5);cam(c,1+.03*k)
     elif i==17:
         z=1-ez((t-E[17]-.1)/.15);room(c,'2a2a2c','151417',1420);cam(c,1+.07*u,540,900);glow(c,540,820,620,'e8c070',.38*z);rect(c,110,420,860,60,'4b3022',11)
         for x in(270,810): oval(c,x,468,15,15,'2a2220',6)

@@ -13,11 +13,16 @@ Each video drops "you" into a random real place and date where something creepy 
 
 Study `episodes/dancing-plague` and `episodes/flannan-isles` first: they set the quality bar.
 
+## True stories only (the owner's firm rule)
+- Every event in every line must be documented. Nothing invented: no added scary moments, people, dialogue, sounds, feelings or details, in words or pictures.
+- "You" is only a point of view: a bystander where real witnesses stood, or a real named person doing what the record says they did (Joseph Moore in flannan-isles).
+- `script.json` has `facts`: each spoken line with the source that backs it. Popular retellings are full of inventions: find them and leave them out, or debunk them on screen as flannan-isles does with the overturned chair.
+- No legends, folklore, hoaxes or ghost stories.
+
 ## Story shape
 - Line 0 is always "Where, and when, do you wake up tonight?" over the spinning globe and the year reel. Line 1 is the place and date with the country lit in red (names as in lib/countries.json). Vary colors, pointer, spin and typography.
-- Then second person, present tense, short plain sentences. An ordinary detail, something slightly wrong, then worse. Concrete things to see and hear. No purple prose.
-- One invented personal beat near the end is the scariest moment. Directly after it, say plainly which part was made up and that the rest is real.
-- Then the real facts with honest hedges ("reportedly", "around"), and a last line that lands.
+- Then second person, present tense, short plain sentences. An ordinary detail, something slightly wrong, then worse. Concrete things to see and hear. Build to the strangest DOCUMENTED detail.
+- Near the end say plainly that it's true, then what is still unknown, with honest hedges ("reportedly", "around"), and a last line that lands.
 - Something must move in every shot, with a new shot at least every 2.5 seconds or so. Change place, palette, voice, drone and sound palette from the last several episodes.
 
 ## Screen layout
