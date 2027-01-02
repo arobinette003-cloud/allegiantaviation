@@ -1,0 +1,37 @@
+# Unused ideas (remove when made; check facts before use, separate legend from record)
+- Roanoke Colony, August 1590: 115 settlers gone, one word carved in a post
+- Devon, England, February 1855: hoofprint trail across miles of snow
+- Tunguska, Siberia, June 1908: the sky splits open, no crater
+- Pont-Saint-Esprit, France, August 1951: the cursed bread
+- Hessdalen valley, Norway, 1981: unexplained lights
+- Tanganyika (Tanzania), January 1962: the laughter epidemic
+- Lake Nyos, Cameroon, August 1986: the lake that exhaled (treat victims with respect)
+- Whittier, Alaska: a town living in one building
+- Kalachi, Kazakhstan, 2013: the village that falls asleep
+- Salem-era Connecticut, May 1780: New England's Dark Day
+- London, February 1814: the last frost fair, ice breaks
+- Krakatoa, August 1883: the loudest sound
+- Mary Celeste, Atlantic, December 1872
+- Ourang Medan: only as an admitted legend
+- Aral Sea, Uzbekistan: ships in a desert
+- Hameln, Germany, 1284: 130 children in the town record
+- Woolpit, England, 12th century: the green children (chronicle legend)
+- Jatinga, India: birds fall from the sky each autumn
+- Derinkuyu, Turkey, 1963: a room behind a wall, a city below
+- Paris catacombs, 1786: bones moved at night
+- Naica, Mexico, 2000: crystal cave that can kill in minutes
+- Door to Hell, Turkmenistan, 1971
+- Eastern State Penitentiary, Philadelphia, 1829: total silence
+- Poveglia, Italy, 1793: quarantine island
+- Bermuda: USS Cyclops, March 1918
+- Dyatlov Pass, Russia, February 1959
+- Kentucky, March 1876: meat falls from the sky
+- Blood rain, Kerala, India, July 2001
+- Eyam, England, September 1665: the village that locked itself in
+- Taos, New Mexico, 1990s: the hum
+- Antarctica, Blood Falls, 1911
+- Antikythera, Greece, 1900: divers report bodies on the seabed (they were statues)
+- Lituya Bay, Alaska, July 1958: the tallest wave
+- Cadaver Synod, Rome, January 897
+- Carrington Event, September 1859: telegraphs run with no power
+- Year Without a Summer, 1816

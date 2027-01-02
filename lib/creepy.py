@@ -203,6 +203,31 @@ def room(c,wall='4a3b3a',floor='2e2224',y=1260,win=None):
     for k in range(7): line(c,[(k*180-20,y),(k*260-250,H)],4,a=.6)
     if win:
         x,yy,w,h=win;rect(c,x,yy,w,h,'161b38',12);glow(c,x+w*.5,yy+h*.5,w*1.3,'8fa0c8',.25);line(c,[(x+w/2,yy),(x+w/2,yy+h)],9);line(c,[(x,yy+h/2),(x+w,yy+h/2)],9)
+def sea(c,t,y,top='2f4a55',deep='0d1a24',amp=22,rows=6,sp=1):
+    """rolling inked waves from y to the bottom"""
+    for r in range(rows):
+        yy=y+r*(H-y)/rows*.9;A_=amp*(1+r*.55);f=.011/(1+r*.35);k=r/(rows-1)
+        c.new_path();c.move_to(-60,H+60);P=[(x,yy+math.sin(x*f*2+t*sp*(1.3+r*.2)+r*2)*A_+math.sin(x*f*5-t*sp*2+r)*A_*.3) for x in range(-60,W+90,30)]
+        for p in P: c.line_to(*p)
+        c.line_to(W+60,H+60);c.close_path();ink(c,mix(top,deep,k),8)
+        for x in range(40+r*60,W,300): q=x+40*math.sin(t*.8+r);line(c,[(q,yy+A_+26),(q+45,yy+A_+14),(q+100,yy+A_+30)],5,'b9ccd0',.5)
+def rain(c,t,a=.4,n=120,ang=.25):
+    r=random.Random(1);c.set_line_width(4);c.set_line_cap(1);c.set_source_rgba(.78,.85,.9,a)
+    for _ in range(n): x,y=(r.random()*1500-t*700)%1500-200,(r.random()*2100+t*2100)%2100-100;c.move_to(x,y);c.line_to(x-70*ang,y+70)
+    c.stroke()
+def lighthouse(c,x,y,s,t=0,lit=0,wall='d8d2c2',band=None):
+    """x,y = base centre; about 640 px tall at s=1"""
+    c.save();c.translate(x,y);c.scale(s,s)
+    if lit:
+        a=t*.9;k=math.cos(a)
+        for d in(-1,1): c.new_path();c.move_to(0,-560);c.line_to(d*k*1500,-560-170);c.line_to(d*k*1500,-560+170);c.close_path();c.set_source_rgba(*hx('ffe9a8',.22*lit));c.fill()
+    poly(c,[(-190,0),(-190,-130),(-60,-130),(-60,0)],mix(wall,'000000',.12),9);poly(c,[(-206,-126),(-126,-190),(-46,-126)],'4a3a3a',9)
+    poly(c,[(-80,0),(-52,-500),(52,-500),(80,0)],wall,10);c.new_path();c.move_to(18,-500);c.line_to(52,-500);c.line_to(80,0);c.line_to(26,0);c.close_path();c.set_source_rgba(.06,.04,.12,.35);c.fill()
+    if band: poly(c,[(-68,-220),(-60,-340),(60,-340),(68,-220)],band,8)
+    for q in(-400,-250): rect(c,-14,q,28,44,'1d1a2a',6,1)
+    rect(c,-24,-84,48,84,'33211c',7,1);rect(c,-74,-522,148,24,'3a3238',8,1);rect(c,-44,-600,88,80,'ffe08a' if lit else '20222e',8,1);line(c,[(0,-600),(0,-522)],6)
+    if lit: glow(c,0,-560,230,'ffe08a',.8*lit)
+    poly(c,[(-56,-598),(0,-662),(56,-598)],'3a3238',9);c.restore()
 _land=json.load(open(L+'/countries.json'))
 def globe(c,x,y,r,lon,lat,hi=None,k=0):
     """k=1 drains the globe and lights up country `hi`"""
