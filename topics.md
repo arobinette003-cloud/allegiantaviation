@@ -1,9 +1,7 @@
 # Topic backlog (remove a line when used; add new popular questions when under 10 remain)
 - What is the tiny hole in the airplane window?
-- Why do jets cruise around 35,000 feet?
 - How does such a heavy plane stay up?
 - Why must window shades be open for takeoff and landing?
-- What are the dings you hear in the cabin?
 - Do pilots and copilots eat different meals?
 - What does autopilot really do?
 - Can a plane fly with one engine? (ETOPS, twin jets over oceans)
@@ -11,3 +9,6 @@
 - Can a big airliner fly itself upside down or do a loop? (hedge: history of test rolls)
 - Why do you have to put your phone in airplane mode?
 - What is the little triangle sticker above some plane windows?
+- Why do planes sometimes circle before landing? (holding patterns)
+- Why do pilots say "Roger" and use the phonetic alphabet?
+- What are the moving flaps on the wing for?
