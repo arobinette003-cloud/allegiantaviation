@@ -1,0 +1,183 @@
+{
+ "title": "The Morning the Sky Split in Two",
+ "place": "Vanavara, Siberia",
+ "country": "Russia",
+ "date": "June 1908",
+ "caption": "True story: one morning in 1908, a man on his porch in Siberia watched the sky split in two. It took 19 years for a scientist to reach the spot, and there was no crater. What would you have thought it was?\n\n#truestory #creepy #mystery #history #tunguska",
+ "sources": [
+  "https://www.wikiwand.com/en/articles/Tunguska_Event",
+  "https://www.ebsco.com/research-starters/earth-and-atmospheric-sciences/tunguska-event",
+  "https://www.slate.com/blogs/the_vault/2013/02/15/tunguska_event_eyewitness_accounts_from_the_last_time_a_heavenly_body_burned.html",
+  "https://aps.org/apsnews/2018/06/tunguska-event",
+  "https://www.rmg.co.uk/stories/space-astronomy/tunguska-event",
+  "https://www.historytoday.com/archive/months-past/tunguska-event",
+  "https://earthsky.org/space/what-is-the-tunguska-explosion/?rand=772280"
+ ],
+ "voice": "bm_lewis",
+ "speed": 1.0,
+ "lines": [
+  "Where, and when, do you wake up tonight?",
+  "Vanavara, Siberia. June 30th, 1908.",
+  "It's morning. You are a man named Semenov, sitting on your porch at a trading post.",
+  "There is forest in every direction.",
+  "Then, to the north, the sky splits in two.",
+  "Fire appears, high and wide, over the trees.",
+  "The heat is so strong, it feels like your shirt is on fire.",
+  "You want to tear it off. Then there's a thump, and you're thrown several feet.",
+  "Next comes a noise like falling rocks, or cannons. The ground shakes. Windows break.",
+  "And you are about forty miles away from it.",
+  "For nights afterward, the sky over Europe glows. People can read outside after midnight.",
+  "It takes nineteen years for a scientist to reach the place where it happened.",
+  "He finds more than eight hundred square miles of forest, knocked flat.",
+  "So he heads for the center, to find the crater.",
+  "There isn't one. Just trees, burned and stripped bare, still standing.",
+  "This is a true story. Most scientists think a space rock exploded in the air, miles above the forest.",
+  "But no large piece of it has ever been found.",
+  "Something flattened a forest, and as far as anyone can tell, it never touched the ground."
+ ],
+ "facts": [
+  {
+   "line": "Vanavara, Siberia. June 30th, 1908.",
+   "claim": "Date and place of the witness",
+   "source": "https://www.wikiwand.com/en/articles/Tunguska_Event",
+   "also": [
+    "https://www.ebsco.com/research-starters/earth-and-atmospheric-sciences/tunguska-event"
+   ]
+  },
+  {
+   "line": "It's morning. You are a man named Semenov, sitting on your porch at a trading post.",
+   "claim": "S. Semenov, sitting on his porch, morning, Vanavara Trading Post",
+   "source": "https://www.slate.com/blogs/the_vault/2013/02/15/tunguska_event_eyewitness_accounts_from_the_last_time_a_heavenly_body_burned.html",
+   "also": [
+    "https://www.wikiwand.com/en/articles/Tunguska_Event",
+    "https://aps.org/apsnews/2018/06/tunguska-event"
+   ]
+  },
+  {
+   "line": "There is forest in every direction.",
+   "claim": "Vanavara stood in the boreal forest (taiga) of central Siberia",
+   "source": "https://www.slate.com/blogs/the_vault/2013/02/15/tunguska_event_eyewitness_accounts_from_the_last_time_a_heavenly_body_burned.html",
+   "also": [
+    "https://www.wikiwand.com/en/articles/Tunguska_Event"
+   ]
+  },
+  {
+   "line": "Then, to the north, the sky splits in two.",
+   "claim": "Semenov, facing north: 'the sky split in two'",
+   "source": "https://www.wikiwand.com/en/articles/Tunguska_Event",
+   "also": [
+    "https://www.rmg.co.uk/stories/space-astronomy/tunguska-event"
+   ]
+  },
+  {
+   "line": "Fire appears, high and wide, over the trees.",
+   "claim": "'fire appeared high and wide over the forest'",
+   "source": "https://www.wikiwand.com/en/articles/Tunguska_Event",
+   "also": [
+    "https://www.rmg.co.uk/stories/space-astronomy/tunguska-event"
+   ]
+  },
+  {
+   "line": "The heat is so strong, it feels like your shirt is on fire.",
+   "claim": "'as if my shirt was on fire'; 'almost burned the shirt off me'",
+   "source": "https://www.wikiwand.com/en/articles/Tunguska_Event",
+   "also": [
+    "https://www.rmg.co.uk/stories/space-astronomy/tunguska-event",
+    "https://www.slate.com/blogs/the_vault/2013/02/15/tunguska_event_eyewitness_accounts_from_the_last_time_a_heavenly_body_burned.html"
+   ]
+  },
+  {
+   "line": "You want to tear it off. Then there's a thump, and you're thrown several feet.",
+   "claim": "'I wanted to tear off my shirt'; 'a strong thump sounded'; thrown about seven feet / a few metres",
+   "source": "https://www.wikiwand.com/en/articles/Tunguska_Event",
+   "also": [
+    "https://www.slate.com/blogs/the_vault/2013/02/15/tunguska_event_eyewitness_accounts_from_the_last_time_a_heavenly_body_burned.html"
+   ]
+  },
+  {
+   "line": "Next comes a noise like falling rocks, or cannons. The ground shakes. Windows break.",
+   "claim": "'as if rocks were falling or cannons were firing, the Earth shook'; 'many windows were shattered'",
+   "source": "https://www.wikiwand.com/en/articles/Tunguska_Event",
+   "also": []
+  },
+  {
+   "line": "And you are about forty miles away from it.",
+   "claim": "Vanavara about 40 miles (65 to 70 km) from the epicentre",
+   "source": "https://www.wikiwand.com/en/articles/Tunguska_Event",
+   "also": [
+    "https://aps.org/apsnews/2018/06/tunguska-event",
+    "https://www.ebsco.com/research-starters/earth-and-atmospheric-sciences/tunguska-event"
+   ]
+  },
+  {
+   "line": "For nights afterward, the sky over Europe glows. People can read outside after midnight.",
+   "claim": "Glow bright enough to read by after midnight; lasted several nights",
+   "source": "https://www.rmg.co.uk/stories/space-astronomy/tunguska-event",
+   "also": [
+    "https://www.ebsco.com/research-starters/earth-and-atmospheric-sciences/tunguska-event",
+    "https://www.historytoday.com/archive/months-past/tunguska-event"
+   ]
+  },
+  {
+   "line": "It takes nineteen years for a scientist to reach the place where it happened.",
+   "claim": "Kulik reached the site in 1927",
+   "source": "https://www.wikiwand.com/en/articles/Tunguska_Event",
+   "also": [
+    "https://aps.org/apsnews/2018/06/tunguska-event",
+    "https://www.ebsco.com/research-starters/earth-and-atmospheric-sciences/tunguska-event",
+    "https://www.historytoday.com/archive/months-past/tunguska-event"
+   ]
+  },
+  {
+   "line": "He finds more than eight hundred square miles of forest, knocked flat.",
+   "claim": "About 2,100 to 2,150 sq km (811 to 830 sq mi). Area measured later, in the 1960s",
+   "source": "https://www.wikiwand.com/en/articles/Tunguska_Event",
+   "also": [
+    "https://earthsky.org/space/what-is-the-tunguska-explosion/?rand=772280",
+    "https://www.ebsco.com/research-starters/earth-and-atmospheric-sciences/tunguska-event"
+   ]
+  },
+  {
+   "line": "So he heads for the center, to find the crater.",
+   "claim": "Kulik expected a huge crater",
+   "source": "https://www.ebsco.com/research-starters/earth-and-atmospheric-sciences/tunguska-event",
+   "also": [
+    "https://aps.org/apsnews/2018/06/tunguska-event"
+   ]
+  },
+  {
+   "line": "There isn't one. Just trees, burned and stripped bare, still standing.",
+   "claim": "No crater; at the centre trees scorched and devoid of branches but upright",
+   "source": "https://www.wikiwand.com/en/articles/Tunguska_Event",
+   "also": [
+    "https://www.ebsco.com/research-starters/earth-and-atmospheric-sciences/tunguska-event",
+    "https://aps.org/apsnews/2018/06/tunguska-event"
+   ]
+  },
+  {
+   "line": "This is a true story. Most scientists think a space rock exploded in the air, miles above the forest.",
+   "claim": "Air burst, 5 to 10 km up, is the leading explanation",
+   "source": "https://www.rmg.co.uk/stories/space-astronomy/tunguska-event",
+   "also": [
+    "https://www.historytoday.com/archive/months-past/tunguska-event",
+    "https://earthsky.org/space/what-is-the-tunguska-explosion/?rand=772280"
+   ]
+  },
+  {
+   "line": "But no large piece of it has ever been found.",
+   "claim": "Lack of large meteorite fragments",
+   "source": "https://earthsky.org/space/what-is-the-tunguska-explosion/?rand=772280",
+   "also": [
+    "https://www.wikiwand.com/en/articles/Tunguska_Event"
+   ]
+  },
+  {
+   "line": "Something flattened a forest, and as far as anyone can tell, it never touched the ground.",
+   "claim": "Summary of the no-crater air-burst finding",
+   "source": "https://www.rmg.co.uk/stories/space-astronomy/tunguska-event",
+   "also": [
+    "https://www.wikiwand.com/en/articles/Tunguska_Event"
+   ]
+  }
+ ]
+}

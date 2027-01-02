@@ -257,6 +257,125 @@ def ripples(c,x,y,t,col='ff5a3a'):
     for k in range(3): q=(t*.7+k/3)%1;c.new_path();c.arc(x,y,20+q*240,0,7);c.set_line_width(7);c.set_source_rgba(*hx(col,(1-q)*.9));c.stroke()
 def fog(c,t,y,a=.3,col='b9bcc0'):
     for k in range(6): x=(k*320+t*34*(1+k%3*.4))%(W+900)-450;glow(c,x,y+(k%3)*60,380,col,a)
+# ---------- more places (added for tunguska) ----------
+def pine(c,x,y,h,col='24382f',lean=0,bare=0,w=7):
+    """conifer, x,y = foot of the trunk. bare=1: a scorched trunk with snapped stubs"""
+    c.save();c.translate(x,y);c.rotate(lean)
+    if bare:
+        poly(c,[(-h*.028,0),(-h*.012,-h),(h*.012,-h*.97),(h*.03,0)],col,w)
+        r=random.Random(int(x*7+h))
+        for k in range(7): yy=-h*(.3+.095*k);d=1 if k%2 else -1;line(c,[(0,yy),(d*h*r.uniform(.03,.075),yy-h*.02)],w*.9)
+    else:
+        rect(c,-h*.022,-h*.16,h*.044,h*.16,'3a2a22',w*.7,1)
+        for k in range(4): b=-h*(.1+.2*k);wd=h*(.2-.04*k);poly(c,[(-wd,b),(-wd*.45,b-h*.03),(0,b-h*.34),(wd*.5,b-h*.03),(wd,b),(wd*.35,b+h*.015),(0,b-h*.01),(-wd*.4,b+h*.018)],mix(col,'ffffff',.04*k),w)
+    c.restore()
+def pines(c,t,y,n,h,col='24382f',seed=1,sway=.012,bare=0,w=7,x0=-60,x1=1140,lean=0):
+    r=random.Random(seed)
+    for k in range(n): pine(c,x0+(x1-x0)*(k+.5)/n+r.uniform(-18,18),y+r.uniform(-8,8),h*r.uniform(.75,1.15),col,lean+sway*math.sin(t*1.6+k),bare,w)
+def felled(c,cx,cy,x,y,l,w=9,col='8a7a62'):
+    """a tree lying flat, pointing away from cx,cy"""
+    a=math.atan2((y-cy)*1.6,x-cx);X,Y=x+math.cos(a)*l,y+math.sin(a)*l*.62
+    line(c,[(x,y),((x+X)/2,(y+Y)/2),(X,Y)],w+8);line(c,[(x,y),((x+X)/2,(y+Y)/2),(X,Y)],w,col);oval(c,x,y,w*.9,w*.9,'4a3424',5)
+    for k in(.45,.6,.75,.88):
+        for d in(-1,1): line(c,[(x+(X-x)*k,y+(Y-y)*k),(x+(X-x)*(k+.1)-d*math.sin(a)*l*.07,y+(Y-y)*(k+.1)+d*math.cos(a)*l*.05)],4)
+# ---------- church pieces (added for cadaver-synod) ----------
+def candle(c,x,y,h,t,w=26,g=.5):
+    """x,y = foot"""
+    rect(c,x-w/2,y-h,w,h,'e9e0c6',7,1);f=w*.2*math.sin(t*11+x);c.new_path();c.move_to(x+f,y-h-w*2.6);c.curve_to(x+w*.9,y-h-w,x+w*.6,y-h-4,x,y-h-4);c.curve_to(x-w*.6,y-h-4,x-w*.9,y-h-w,x+f,y-h-w*2.6);ink(c,'f6c04c',5);glow(c,x,y-h-w,w*8*(1+.06*math.sin(t*13+x)),'f6b03c',g)
+def nave(c,t,wall='4a2a2c',gold='b8863a',floor='2c1c20',y=1240):
+    """inside of an early basilica: columns, apse and candles"""
+    c.set_source(lin(0,0,0,y,(0,mix(wall,'000000',.6)),(1,wall)));c.paint()
+    c.new_path();c.move_to(270,y);c.line_to(270,620);c.curve_to(270,250,810,250,810,620);c.line_to(810,y);c.close_path();ink(c,lin(0,300,0,y,(0,gold),(1,mix(gold,'2a1210',.7))),14)
+    r=random.Random(2)
+    for n in range(46): a=r.uniform(3.3,6.1);d=r.uniform(120,250);qx,qy=540+math.cos(a)*d,620+math.sin(a)*d*1.15;rect(c,qx,qy,12,12,mix(gold,'fff0b0',r.random()*.7),0,0)
+    for x in(70,190,890,1010):
+        s=1 if x in(70,1010) else .8;yy=y+(70 if s==1 else 0);rect(c,x-42*s,330,84*s,yy-330,mix('b8a894','2a1210',.35 if s==1 else .55),11)
+        for q in(-.5,0,.5): line(c,[(x+q*40*s,370),(x+q*40*s,yy-20)],4,a=.45)
+        rect(c,x-62*s,290,124*s,52,mix('b8a894','2a1210',.3),10);rect(c,x-58*s,yy-30,116*s,40,mix('b8a894','2a1210',.4),10)
+    c.rectangle(-60,y,1240,900);c.set_source(lin(0,y,0,H,(0,floor),(1,mix(floor,'000000',.6))));c.fill();line(c,[(-60,y),(1140,y)],9)
+    for k in range(7): line(c,[(k*180,y),(k*270-280,H)],4,a=.5)
+    for x in(300,780): candle(c,x,y+20,150,t)
+def robed(c,x,y,s,col='5a2f34',trim='d8cfb8',back=False,sway=0,arm=None,**k):
+    """a standing person in a long robe, x,y = ground. arm = angle of a raised right arm"""
+    c.save();c.translate(x,y);c.scale(s,s);c.rotate(sway);oval(c,0,4,130,18,C.SolidPattern(0,0,0,.35),0);sk=SK.get(k.get('skin','pale'),k.get('skin','pale'))
+    c.new_path();c.move_to(-54,-470);c.curve_to(-120,-440,-118,-200,-136,0);c.line_to(136,0);c.curve_to(118,-200,120,-440,54,-470);c.close_path();ink(c,col,10)
+    c.new_path();c.move_to(40,-460);c.curve_to(110,-430,112,-200,132,0);c.line_to(60,0);c.curve_to(60,-200,56,-300,40,-460);c.close_path();c.set_source_rgba(.04,.02,.1,.35);c.fill()
+    for q in(-60,-10,50): line(c,[(q*.6,-300),(q*.9,-150),(q*1.3,-14)],5,a=.5)
+    if trim and not back: rect(c,-20,-440,40,436,trim,7,1)
+    if arm is None: 
+        for d in(-1,1): limb(c,d*70,-420,d*.25,-d*.75,110,48,mix(col,'000000',.1 if d<0 else .3),sk=sk)
+    else: limb(c,-70,-420,-.25,.75,110,48,col,sk=sk);limb(c,66,-420,arm,arm,104,48,mix(col,'000000',.3),sk=sk)
+    poly(c,[(-18,-500),(18,-500),(22,-456),(-22,-456)],mix(sk,'2b2340',.38),7)
+    if back:
+        hc=k.get('hc','5b3520');oval(c,0,-570,66,78,hc,9);oval(c,0,-610,34,24,mix(sk,hc,.2),6)
+    else: head(c,0,-560,.43,**k)
+    c.restore()
+# ---------- island pieces (added for krakatoa-guns) ----------
+def palm(c,x,y,h,t,wind=0,col='2f5a48',w=9):
+    """x,y = foot. wind bends it to the left"""
+    b=-wind*h*.35*(1+.15*math.sin(t*5+x));mx,my=x+b*.3,y-h*.55;X,Y=x+b,y-h*(1-.12*wind);line(c,[(x,y),(mx,my),(X,Y)],h*.07+w,INK);line(c,[(x,y),(mx,my),(X,Y)],h*.07-3,'7a5f44')
+    for k,a in enumerate((-2.9,-2.3,-1.5,-.8,-.2,.35,2.8)):
+        a=a+.08*math.sin(t*(2+wind*5)+k);L=h*.42;dx=math.cos(a)*L-wind*L*.55;dy=math.sin(a)*L*.6;c.new_path();c.move_to(X,Y);c.curve_to(X+dx*.4,Y+dy-L*.16,X+dx*.8,Y+dy-L*.05,X+dx,Y+dy+L*.28);c.curve_to(X+dx*.7,Y+dy+L*.12,X+dx*.35,Y+dy*.6+L*.12,X,Y);c.close_path();ink(c,mix(col,'0a0614',.12*(k%3)),w*.8)
+    for d in(-1,1): oval(c,X+d*h*.03,Y+h*.03,h*.03,h*.035,'5a4030',5)
+def steamer(c,x,y,s,t,col='2a2430',light=1):
+    c.save();c.translate(x,y+10*math.sin(t*1.5));c.rotate(.03*math.sin(t*1.2));c.scale(s,s);poly(c,[(-260,-20),(270,-50),(210,70),(-210,70)],col,11);rect(c,-120,-100,220,76,'b8ad98',9);rect(c,-20,-220,54,122,'7a2f2b',9);line(c,[(-190,-26),(-186,-240)],9);line(c,[(190,-44),(194,-240)],9)
+    for q in(-90,-30,30): rect(c,q,-80,30,30,'f2c35a' if light else '2a2a34',5)
+    c.restore()
+def clockface(c,x,y,r,hours,rim='6b4a30'):
+    oval(c,x,y,r*1.14,r*1.14,rim,12);oval(c,x,y,r,r,'e6dcc0',8)
+    for k in range(12): a=k*math.pi/6;line(c,[(x+math.sin(a)*r*.82,y-math.cos(a)*r*.82),(x+math.sin(a)*r*.93,y-math.cos(a)*r*.93)],7)
+    for a,l,w in((hours*math.pi/6,.5,14),(hours*2*math.pi,.76,9)): line(c,[(x,y),(x+math.sin(a)*r*l,y-math.cos(a)*r*l)],w)
+    oval(c,x,y,r*.07,r*.07,INK,0)
+# ---------- savanna pieces (added for tsavo-lions) ----------
+def eyes(c,x,y,s,a=1,col='ffd050',blink=1):
+    """a pair of eyes shining in the dark"""
+    for d in(-1,1): glow(c,x+d*30*s,y,54*s,col,.55*a);c.new_path();c.save();c.translate(x+d*30*s,y);c.rotate(d*.25);c.scale(15*s,max(.5,11*s*blink));c.arc(0,0,1,0,7);c.restore();c.set_source_rgba(*hx('fff0a8',a));c.fill()
+def lionface(c,x,y,s,col='b98a4e',look=0,mouth=0,lit=1):
+    """maneless lion, front view; s=1 is about 420 px wide"""
+    c.save();c.translate(x,y);c.scale(s,s);dk=mix(col,'140c14',.45)
+    for d in(-1,1): oval(c,d*150,-170,62,66,col,11);oval(c,d*150,-160,34,38,dk,6)
+    def f(): c.new_path();blob(c,[(0,-222),(120,-196),(186,-90),(180,30),(130,120),(96,210),(0,246),(-96,210),(-130,120),(-180,30),(-186,-90),(-120,-196)])
+    f();ink(c,col,13);c.save();f();c.clip();c.new_path();c.move_to(60,-240);c.line_to(96,-60);c.line_to(70,60);c.line_to(110,250);c.line_to(260,250);c.line_to(260,-240);c.close_path();c.set_source_rgba(*hx(dk,.6));c.fill();c.restore()
+    c.new_path();blob(c,[(0,40),(84,80),(104,160),(60,216),(0,226),(-60,216),(-104,160),(-84,80)]);ink(c,mix(col,'f3e6c8',.45),9)
+    if mouth>0: oval(c,0,186,48,8+34*mouth,'3a0f12',8);[poly(c,[(d*30-9,164),(d*30+9,164),(d*30,164+28*mouth)],'efe6cf',5) for d in(-1,1)]
+    line(c,[(-52,-10),(-44,60),(-34,92)],8,a=.7);line(c,[(52,-10),(44,60),(34,92)],8,a=.7)
+    poly(c,[(-44,84),(44,84),(0,128)],'4a2a2a',9);line(c,[(0,128),(0,160)],8)
+    if mouth<=0: line(c,[(-60,178),(-30,186),(0,160),(30,186),(60,178)],8)
+    for d in(-1,1):
+        c.save();c.translate(d*88,-46);c.rotate(-d*.26);oval(c,0,0,40,24,'f2c84a' if lit else 'b8a050',9);oval(c,look*14,0,11,13,'0a0608',0);line(c,[(-50,-16),(0,-26),(50,-16)],15);c.restore()
+        for k in range(3): oval(c,d*(48+k*16),150+k*9,4,4,INK,0);line(c,[(d*(60+k*12),152+k*12),(d*200,130+k*34)],3,'e9dcc0',.6)
+    for k in(-34,0,34): line(c,[(k,-196),(k*.8,-130)],6,a=.45)
+    c.restore()
+def lionside(c,x,y,s,t,col='a87c46',flip=1,walk=1,w=10):
+    """maneless lion walking, side view; x,y = ground under the belly. flip=-1 faces right"""
+    c.save();c.translate(x,y);c.scale(s*flip,s);b=6*math.sin(t*5)*walk;dk=mix(col,'140c14',.35)
+    def leg(px,ph,cc):
+        a=.35*math.sin(t*5+ph)*walk;X=px+math.sin(a)*100;Xf=px+math.sin(a)*150+(30 if math.cos(t*5+ph)>0 and walk else 0)
+        for lw,q in((54+w,INK),(54-w,cc)): c.new_path();c.move_to(px,-205+b);c.line_to(X,-100);c.line_to(Xf,-18-12*max(0,math.cos(t*5+ph))*walk);c.set_line_width(lw*.8);c.set_line_cap(1);c.set_line_join(1);c.set_source_rgba(*hx(q));c.stroke()
+        oval(c,Xf-14,-14-12*max(0,math.cos(t*5+ph))*walk,34,18,cc,w*.8)
+    leg(-170,3.1,dk);leg(190,0,dk);z=30*math.sin(t*2);line(c,[(250,-250+b),(360,-190),(400,-90),(440,-120+z)],30,INK);line(c,[(250,-250+b),(360,-190),(400,-90),(440,-120+z)],15,col);oval(c,444,-122+z,26,18,'3a2418',w*.8)
+    c.new_path();blob(c,[(-250,-296+b),(-170,-350+b),(-60,-316+b),(80,-296+b),(200,-324+b),(276,-262+b),(262,-186+b),(180,-176+b),(40,-170+b),(-110,-158+b),(-230,-184+b)]);ink(c,col,w)
+    leg(-210,0,col);leg(236,3.1,col)
+    c.save();c.translate(-315,-306+b+6*math.sin(t*2.5));c.scale(1.12,1.12);c.new_path();blob(c,[(100,-56),(36,-94),(-44,-84),(-90,-40),(-166,-10),(-186,32),(-164,74),(-90,86),(10,96),(92,74)]);ink(c,col,w);oval(c,48,-84,27,32,col,w*.8);oval(c,48,-80,13,17,dk,0);oval(c,-62,-22,19,12,'f2c84a',5);oval(c,-64,-22,6,10,INK,0);line(c,[(-96,-24),(-66,-42),(-30,-40)],9);poly(c,[(-188,16),(-150,-4),(-158,30)],'3a2020',5);line(c,[(-168,54),(-120,58),(-74,40)],7);[line(c,[(-140+k*8,44+k*8),(-90+k*8,70+k*16)],2.5,'e9dcc0',.6) for k in(0,1,2)];c.restore()
+    c.restore()
+def thorns(c,x0,x1,y,h,seed=1,col='3a2a22',w=8):
+    """a thorn-bush fence"""
+    r=random.Random(seed);n=int((x1-x0)/46)
+    for k in range(n):
+        x=x0+(k+.5)*(x1-x0)/n;a=r.uniform(-.9,.9);L=h*r.uniform(.7,1.2);P=[(x-math.sin(a)*L*.3,y+10),(x+r.uniform(-20,20),y-L*.5),(x+math.sin(a)*L*.8,y-L)];line(c,P,w+5,INK);line(c,P,w,col)
+        for q in(.3,.5,.7,.9): X=P[0][0]+(P[2][0]-P[0][0])*q;Y=P[0][1]+(P[2][1]-P[0][1])*q;d=r.choice((-1,1));line(c,[(X,Y),(X+d*r.uniform(16,34),Y-r.uniform(10,30))],5,mix(col,'000000',.3))
+def tent(c,x,y,s,col='c9b88e',dark=0):
+    col=mix(col,'0a0c1c',dark);c.save();c.translate(x,y);c.scale(s,s);poly(c,[(-230,0),(0,-300),(230,0)],col,11);poly(c,[(0,-300),(230,0),(70,0)],mix(col,'000000',.3),0);poly(c,[(-60,0),(0,-210),(60,0)],'120c10',9);line(c,[(0,-300),(0,-330)],9);line(c,[(-230,0),(-280,26)],5);line(c,[(230,0),(280,26)],5);c.restore()
+def campfire(c,x,y,s,t,k=1):
+    glow(c,x,y-60*s,460*s*k*(1+.05*math.sin(t*13)),'ff9a3a',.7*k)
+    for a in(-1,1): line(c,[(x-a*90*s,y+14*s),(x+a*90*s,y-20*s)],30*s,INK);line(c,[(x-a*88*s,y+13*s),(x+a*88*s,y-19*s)],17*s,'5a3a28')
+    for w,h,q in((74,230,'e8562a'),(50,160,'f6a03c'),(26,90,'ffe08a')):
+        f=14*math.sin(t*11+w)*s;c.new_path();c.move_to(x-w*s,y-8*s);c.curve_to(x-w*1.2*s,y-h*.5*s,x-10*s+f*.4,y-h*.55*s,x+f,y-h*k*s);c.curve_to(x+20*s,y-h*.5*s,x+w*1.3*s,y-h*.45*s,x+w*s,y-8*s);c.close_path();ink(c,q,8*s if w==74 else 0)
+def acacia(c,x,y,s,col='3a4a2c'):
+    c.save();c.translate(x,y);c.scale(s,s)
+    for P in([(0,0),(10,-200),(-20,-360)],[(6,-220),(120,-330),(210,-420)],[(4,-240),(-110,-350),(-220,-420)]): line(c,P,40,INK);line(c,P,24,'5a4430')
+    for a,b,w in((-210,-450,210),(200,-456,220),(0,-510,260)): c.new_path();blob(c,[(a-w,b+20),(a-w*.6,b-50),(a,b-70),(a+w*.6,b-50),(a+w,b+20),(a,b+40)]);ink(c,col,11)
+    c.restore()
 # ---------- finish ----------
 _v={};_gr=[]
 def _grain():

@@ -1,0 +1,191 @@
+{
+ "title": "They Put a Dead Pope on Trial",
+ "place": "Rome",
+ "country": "Italy",
+ "date": "January 897",
+ "caption": "True story: in the year 897, a pope had the body of an earlier pope dug up, dressed and put on trial. A year later, they had to ban it. Who do you think was really on trial here?\n\n#truestory #creepy #darkhistory #history #rome",
+ "sources": [
+  "https://wikiwand.com/en/articles/Cadaver_Synod",
+  "https://www.atlasobscura.com/articles/2856",
+  "https://www.ilfoglio.it/en/religion/2026/10/02/news/the-desecration-of-the-body-of-poor-papa-formoso-who-was-condemned-after-his-death--409336",
+  "https://www.nationalgeographic.com/history/history-magazine/article/vatican-dead-pope-on-trial",
+  "https://www.wikiwand.com/en/articles/Formosus",
+  "https://daily.jstor.org/the-cadaver-synod-putting-a-dead-pope-on-trial/",
+  "https://pubmed.ncbi.nlm.nih.gov/26678952/"
+ ],
+ "voice": "bf_emma",
+ "speed": 0.98,
+ "lines": [
+  "Where, and when, do you wake up tonight?",
+  "Rome. January, 897.",
+  "You're standing in a great church. A trial is about to begin.",
+  "They bring in the accused. He's dressed in the robes of a pope.",
+  "He doesn't look at anyone. He's been dead for months.",
+  "His name was Pope Formosus. They dug him up for this.",
+  "They prop him up on a throne, and the trial goes ahead.",
+  "A deacon is chosen to stand by the body, and answer for it.",
+  "His accuser is the living pope, Stephen the Sixth.",
+  "Why did you take the throne of Rome? That's the question one writer recorded.",
+  "The dead man is found guilty.",
+  "They strip off his robes. They cut off three fingers, the ones he used for blessings.",
+  "They bury him. Then they dig him up again, and throw him in the river Tiber.",
+  "But the city turns on Stephen. Within months, he's in prison, and then he's strangled.",
+  "The body comes back out of the river. The accounts don't agree on how.",
+  "Formosus is buried one more time, at Saint Peter's, with honors.",
+  "This is a true story. Historians call it the Cadaver Synod.",
+  "And the next year, a new pope had to make it a rule. No more putting the dead on trial."
+ ],
+ "facts": [
+  {
+   "line": "Rome. January, 897.",
+   "claim": "Trial held in January 897",
+   "source": "https://wikiwand.com/en/articles/Cadaver_Synod",
+   "also": [
+    "https://www.atlasobscura.com/articles/2856",
+    "https://www.ilfoglio.it/en/religion/2026/10/02/news/the-desecration-of-the-body-of-poor-papa-formoso-who-was-condemned-after-his-death--409336"
+   ]
+  },
+  {
+   "line": "You're standing in a great church. A trial is about to begin.",
+   "claim": "The synod met in a Roman basilica (sources differ: the Lateran or St Peter's)",
+   "source": "https://wikiwand.com/en/articles/Cadaver_Synod",
+   "also": [
+    "https://www.nationalgeographic.com/history/history-magazine/article/vatican-dead-pope-on-trial",
+    "https://www.atlasobscura.com/articles/2856"
+   ]
+  },
+  {
+   "line": "They bring in the accused. He's dressed in the robes of a pope.",
+   "claim": "The body was dressed in papal vestments",
+   "source": "https://www.nationalgeographic.com/history/history-magazine/article/vatican-dead-pope-on-trial",
+   "also": [
+    "https://www.wikiwand.com/en/articles/Formosus",
+    "https://daily.jstor.org/the-cadaver-synod-putting-a-dead-pope-on-trial/"
+   ]
+  },
+  {
+   "line": "He doesn't look at anyone. He's been dead for months.",
+   "claim": "Dead for seven to nine months (died 4 April 896)",
+   "source": "https://wikiwand.com/en/articles/Cadaver_Synod",
+   "also": [
+    "https://www.nationalgeographic.com/history/history-magazine/article/vatican-dead-pope-on-trial",
+    "https://pubmed.ncbi.nlm.nih.gov/26678952/"
+   ]
+  },
+  {
+   "line": "His name was Pope Formosus. They dug him up for this.",
+   "claim": "Body of Pope Formosus exhumed for trial",
+   "source": "https://wikiwand.com/en/articles/Cadaver_Synod",
+   "also": [
+    "https://www.nationalgeographic.com/history/history-magazine/article/vatican-dead-pope-on-trial",
+    "https://daily.jstor.org/the-cadaver-synod-putting-a-dead-pope-on-trial/"
+   ]
+  },
+  {
+   "line": "They prop him up on a throne, and the trial goes ahead.",
+   "claim": "Propped up on a throne (National Geographic says chair)",
+   "source": "https://wikiwand.com/en/articles/Cadaver_Synod",
+   "also": [
+    "https://daily.jstor.org/the-cadaver-synod-putting-a-dead-pope-on-trial/",
+    "https://www.nationalgeographic.com/history/history-magazine/article/vatican-dead-pope-on-trial"
+   ]
+  },
+  {
+   "line": "A deacon is chosen to stand by the body, and answer for it.",
+   "claim": "A deacon was appointed to answer for the corpse, standing beside it",
+   "source": "https://wikiwand.com/en/articles/Cadaver_Synod",
+   "also": [
+    "https://daily.jstor.org/the-cadaver-synod-putting-a-dead-pope-on-trial/",
+    "https://www.ilfoglio.it/en/religion/2026/10/02/news/the-desecration-of-the-body-of-poor-papa-formoso-who-was-condemned-after-his-death--409336"
+   ]
+  },
+  {
+   "line": "His accuser is the living pope, Stephen the Sixth.",
+   "claim": "Stephen VI put him on trial",
+   "source": "https://wikiwand.com/en/articles/Cadaver_Synod",
+   "also": [
+    "https://daily.jstor.org/the-cadaver-synod-putting-a-dead-pope-on-trial/",
+    "https://www.nationalgeographic.com/history/history-magazine/article/vatican-dead-pope-on-trial"
+   ]
+  },
+  {
+   "line": "Why did you take the throne of Rome? That's the question one writer recorded.",
+   "claim": "Liutprand of Cremona: 'When you were bishop of Porto, why did you usurp the universal Roman See...?'",
+   "source": "https://wikiwand.com/en/articles/Cadaver_Synod",
+   "also": [
+    "https://www.nationalgeographic.com/history/history-magazine/article/vatican-dead-pope-on-trial"
+   ]
+  },
+  {
+   "line": "The dead man is found guilty.",
+   "claim": "Guilty verdict, acts annulled",
+   "source": "https://wikiwand.com/en/articles/Cadaver_Synod",
+   "also": [
+    "https://daily.jstor.org/the-cadaver-synod-putting-a-dead-pope-on-trial/",
+    "https://www.nationalgeographic.com/history/history-magazine/article/vatican-dead-pope-on-trial"
+   ]
+  },
+  {
+   "line": "They strip off his robes. They cut off three fingers, the ones he used for blessings.",
+   "claim": "Vestments stripped; three blessing fingers of the right hand cut off",
+   "source": "https://wikiwand.com/en/articles/Cadaver_Synod",
+   "also": [
+    "https://www.nationalgeographic.com/history/history-magazine/article/vatican-dead-pope-on-trial",
+    "https://www.atlasobscura.com/articles/2856"
+   ]
+  },
+  {
+   "line": "They bury him. Then they dig him up again, and throw him in the river Tiber.",
+   "claim": "Buried, dug up again, thrown into the Tiber",
+   "source": "https://wikiwand.com/en/articles/Cadaver_Synod",
+   "also": [
+    "https://www.nationalgeographic.com/history/history-magazine/article/vatican-dead-pope-on-trial"
+   ]
+  },
+  {
+   "line": "But the city turns on Stephen. Within months, he's in prison, and then he's strangled.",
+   "claim": "Uprising; imprisoned and strangled by summer 897",
+   "source": "https://wikiwand.com/en/articles/Cadaver_Synod",
+   "also": [
+    "https://daily.jstor.org/the-cadaver-synod-putting-a-dead-pope-on-trial/",
+    "https://www.ilfoglio.it/en/religion/2026/10/02/news/the-desecration-of-the-body-of-poor-papa-formoso-who-was-condemned-after-his-death--409336"
+   ]
+  },
+  {
+   "line": "The body comes back out of the river. The accounts don't agree on how.",
+   "claim": "Washed up (Wikipedia), found by fishermen (Liutprand), a monk or a hermit",
+   "source": "https://wikiwand.com/en/articles/Cadaver_Synod",
+   "also": [
+    "https://daily.jstor.org/the-cadaver-synod-putting-a-dead-pope-on-trial/",
+    "https://www.wikiwand.com/en/articles/Formosus",
+    "https://www.ilfoglio.it/en/religion/2026/10/02/news/the-desecration-of-the-body-of-poor-papa-formoso-who-was-condemned-after-his-death--409336"
+   ]
+  },
+  {
+   "line": "Formosus is buried one more time, at Saint Peter's, with honors.",
+   "claim": "Reburied in St Peter's with full honours",
+   "source": "https://wikiwand.com/en/articles/Cadaver_Synod",
+   "also": [
+    "https://www.nationalgeographic.com/history/history-magazine/article/vatican-dead-pope-on-trial"
+   ]
+  },
+  {
+   "line": "This is a true story. Historians call it the Cadaver Synod.",
+   "claim": "Name of the event",
+   "source": "https://wikiwand.com/en/articles/Cadaver_Synod",
+   "also": [
+    "https://daily.jstor.org/the-cadaver-synod-putting-a-dead-pope-on-trial/",
+    "https://pubmed.ncbi.nlm.nih.gov/26678952/"
+   ]
+  },
+  {
+   "line": "And the next year, a new pope had to make it a rule. No more putting the dead on trial.",
+   "claim": "John IX in 898 prohibited any future trial of a corpse",
+   "source": "https://wikiwand.com/en/articles/Cadaver_Synod",
+   "also": [
+    "https://www.nationalgeographic.com/history/history-magazine/article/vatican-dead-pope-on-trial",
+    "https://www.wikiwand.com/en/articles/Formosus"
+   ]
+  }
+ ]
+}

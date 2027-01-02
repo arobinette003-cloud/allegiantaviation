@@ -1,7 +1,6 @@
 # Unused ideas: documented events only. Check every fact before use and leave out what retellings invented. Remove when made.
 - Roanoke Colony, August 1590: 115 settlers gone, one word carved in a post
 - Devon, England, February 1855: hoofprint trail across miles of snow
-- Tunguska, Siberia, June 1908: the sky splits open, no crater
 - Pont-Saint-Esprit, France, August 1951: the cursed bread
 - Hessdalen valley, Norway, 1981: unexplained lights
 - Tanganyika (Tanzania), January 1962: the laughter epidemic
@@ -27,6 +26,5 @@
 - Antarctica, Blood Falls, 1911
 - Antikythera, Greece, 1900: divers report bodies on the seabed (they were statues)
 - Lituya Bay, Alaska, July 1958: the tallest wave
-- Cadaver Synod, Rome, January 897
 - Carrington Event, September 1859: telegraphs run with no power
 - Year Without a Summer, 1816

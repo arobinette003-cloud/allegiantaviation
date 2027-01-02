@@ -8,7 +8,7 @@ Each video drops "you" into a random real place and date where something creepy 
 3. `python3 make.py episodes/<slug> voice` records it and prints when each line starts and ends. The last line must end between 61 and 84 s.
 4. `episodes/<slug>/scenes.py`: `from creepy import *`, then `scene(c,t,i)` draws scene `i` at time `t`. `A[i]`/`E[i]` = line i starts/ends, `S[i]` = its scene starts. `NOCAP` = lines without captions.
 5. `episodes/<slug>/sound.py`: `DRONE` and `fx(k)`
-6. `python3 make.py episodes/<slug> stills 1.2 4.9 ...` two stills per line. Tile them with ffmpeg and LOOK at every one.
+6. `python3 make.py episodes/<slug> stills 1.2 4.9 ...` two stills per line. Tile them with ffmpeg and LOOK at every one. `sh sheet.sh <slug>` does both (sheetN.png); `sh sheet.sh <slug> final` tiles the finished video.
 7. `python3 make.py episodes/<slug> render` -> `videos/<slug>.mp4` (about 3 minutes)
 
 Study `episodes/dancing-plague` and `episodes/flannan-isles` first: they set the quality bar.
@@ -31,7 +31,7 @@ Study `episodes/dancing-plague` and `episodes/flannan-isles` first: they set the
 - No rapid flashing: never more than 3 flashes a second.
 
 ## Kit (lib/creepy.py)
-people: `head`, `bust`, `figure` (poses, `back=True`), `dance`, `crowd`, `limb` | places: `street`, `house`, `room`, `sky`, `sea`, `rain`, `fog`, `moon`, `stars`, `lighthouse`, `globe`, `bony`, `ripples` | tools: `ink`, `poly`, `blob`, `line`, `oval`, `rect`, `text`, `glow`, `cam`, `talk`, `ez`, `on`, `mix`. Add good new pieces here so later episodes can use them, without changing how existing ones look.
+people: `head`, `bust`, `figure` (poses, `back=True`), `dance`, `crowd`, `limb` | places: `street`, `house`, `room`, `sky`, `sea`, `rain`, `fog`, `moon`, `stars`, `lighthouse`, `globe`, `bony`, `ripples`, `pine`, `pines`, `felled`, `nave`, `candle`, `robed`, `palm`, `steamer`, `clockface`, `tent`, `campfire`, `thorns`, `acacia`, `eyes`, `lionface`, `lionside` | tools: `ink`, `poly`, `blob`, `line`, `oval`, `rect`, `text`, `glow`, `cam`, `talk`, `ez`, `on`, `mix`. Add good new pieces here so later episodes can use them, without changing how existing ones look.
 voices: am_onyx, bm_george, am_michael, bm_lewis, af_nicole (whisper), bf_emma. sounds: `put drum tap bell boom riser whoosh pluck bp`.
 
 ## Queue
