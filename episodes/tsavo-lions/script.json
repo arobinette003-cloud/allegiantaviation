@@ -1,0 +1,160 @@
+{
+ "title": "Two Lions Stopped a Railway",
+ "place": "Tsavo",
+ "country": "Kenya",
+ "date": "December 1898",
+ "caption": "True story: in 1898, two lions stopped work on a railway in Kenya for three weeks. They're still on display in Chicago today. Would you have stayed in that camp?\n\n#truestory #creepy #history #lions #darkhistory",
+ "sources": [
+  "https://www.fieldmuseum.org/blog/tsavo-lions",
+  "https://www.gutenberg.org/files/3810/3810-h/3810-h.htm",
+  "https://news.ucsc.edu/2009/11/legendary-man-eating-lions-of-tsavo-likely-ate-about-35-people-not-135-say-scientists",
+  "https://news.illinois.edu/genomic-study-identifies-human-animal-hair-in-man-eater-lions-teeth/",
+  "https://www.sciencenews.org/article/dna-hair-teeth-diet-lions",
+  "https://www.nationalgeographic.com/animals/article/man-eating-lions-teeth-kenya"
+ ],
+ "voice": "am_onyx",
+ "speed": 1.0,
+ "lines": [
+  "Where, and when, do you wake up tonight?",
+  "Tsavo, Kenya. December, 1898.",
+  "You're one of the workers building a railway bridge over this river.",
+  "At night, you sleep in a tent, behind a fence made of thorns.",
+  "Two lions have learned how to get through it.",
+  "They've been coming for nine months. They don't have manes.",
+  "You keep the fires burning all night. You shout. They come anyway.",
+  "And they seem to hit a different camp each night. So nobody knows who's next.",
+  "You hear them roar in the distance. Then the roaring stops.",
+  "That's the worst part. It means they're hunting.",
+  "On December first, hundreds of men throw themselves on the rails, to stop a train and get out.",
+  "For three weeks, all the work stops.",
+  "Those who stay sleep in trees, on roofs, on water tanks. Some dig pits inside their tents.",
+  "The engineer, John Patterson, waits on a platform in the dark. By his account, a lion circles him for two hours.",
+  "He shoots that one. Twenty days later, he gets the other.",
+  "He claimed they killed a hundred and thirty five people. Scientists later tested the lions, and say they ate around thirty five.",
+  "In 2024, more scientists checked hair stuck in their broken teeth. Some of it was human.",
+  "This is a true story. The lions are still here, in a museum in Chicago. And nobody knows for sure why they started."
+ ],
+ "facts": [
+  {
+   "line": "Tsavo, Kenya. December, 1898.",
+   "claim": "Place and date",
+   "source": "https://www.fieldmuseum.org/blog/tsavo-lions",
+   "also": [
+    "https://www.gutenberg.org/files/3810/3810-h/3810-h.htm",
+    "https://news.ucsc.edu/2009/11/legendary-man-eating-lions-of-tsavo-likely-ate-about-35-people-not-135-say-scientists"
+   ]
+  },
+  {
+   "line": "You're one of the workers building a railway bridge over this river.",
+   "claim": "Railway bridge over the Tsavo River, begun March 1898",
+   "source": "https://www.fieldmuseum.org/blog/tsavo-lions",
+   "also": [
+    "https://www.gutenberg.org/files/3810/3810-h/3810-h.htm"
+   ]
+  },
+  {
+   "line": "At night, you sleep in a tent, behind a fence made of thorns.",
+   "claim": "Camps ringed by thorn fences (bomas)",
+   "source": "https://www.gutenberg.org/files/3810/3810-h/3810-h.htm",
+   "also": []
+  },
+  {
+   "line": "Two lions have learned how to get through it.",
+   "claim": "'the lions managed to jump over or to break through'",
+   "source": "https://www.gutenberg.org/files/3810/3810-h/3810-h.htm",
+   "also": []
+  },
+  {
+   "line": "They've been coming for nine months. They don't have manes.",
+   "claim": "Two maneless males, over nine months",
+   "source": "https://www.fieldmuseum.org/blog/tsavo-lions",
+   "also": [
+    "https://news.ucsc.edu/2009/11/legendary-man-eating-lions-of-tsavo-likely-ate-about-35-people-not-135-say-scientists"
+   ]
+  },
+  {
+   "line": "You keep the fires burning all night. You shout. They come anyway.",
+   "claim": "Fires burning all night; 'Shots, shouting and firebrands they alike held in derision'",
+   "source": "https://www.gutenberg.org/files/3810/3810-h/3810-h.htm",
+   "also": []
+  },
+  {
+   "line": "And they seem to hit a different camp each night. So nobody knows who's next.",
+   "claim": "'their tactics seemed to be to break into a different camp each night'",
+   "source": "https://www.gutenberg.org/files/3810/3810-h/3810-h.htm",
+   "also": []
+  },
+  {
+   "line": "You hear them roar in the distance. Then the roaring stops.",
+   "claim": "'the roars completely ceased'",
+   "source": "https://www.gutenberg.org/files/3810/3810-h/3810-h.htm",
+   "also": []
+  },
+  {
+   "line": "That's the worst part. It means they're hunting.",
+   "claim": "'and we knew that they were stalking for their prey'",
+   "source": "https://www.gutenberg.org/files/3810/3810-h/3810-h.htm",
+   "also": []
+  },
+  {
+   "line": "On December first, hundreds of men throw themselves on the rails, to stop a train and get out.",
+   "claim": "'Some hundreds of them stopped the first passing train by throwing themselves on the rails'",
+   "source": "https://www.gutenberg.org/files/3810/3810-h/3810-h.htm",
+   "also": []
+  },
+  {
+   "line": "For three weeks, all the work stops.",
+   "claim": "'the railway works were completely stopped; and for the next three weeks'",
+   "source": "https://www.gutenberg.org/files/3810/3810-h/3810-h.htm",
+   "also": [
+    "https://news.ucsc.edu/2009/11/legendary-man-eating-lions-of-tsavo-likely-ate-about-35-people-not-135-say-scientists",
+    "https://www.fieldmuseum.org/blog/tsavo-lions"
+   ]
+  },
+  {
+   "line": "Those who stay sleep in trees, on roofs, on water tanks. Some dig pits inside their tents.",
+   "claim": "Chapter VI of Patterson",
+   "source": "https://www.gutenberg.org/files/3810/3810-h/3810-h.htm",
+   "also": []
+  },
+  {
+   "line": "The engineer, John Patterson, waits on a platform in the dark. By his account, a lion circles him for two hours.",
+   "claim": "'For about two hours he horrified me by slowly creeping round and round my crazy structure'",
+   "source": "https://www.gutenberg.org/files/3810/3810-h/3810-h.htm",
+   "also": []
+  },
+  {
+   "line": "He shoots that one. Twenty days later, he gets the other.",
+   "claim": "First lion then second 20 days later, December 1898",
+   "source": "https://news.ucsc.edu/2009/11/legendary-man-eating-lions-of-tsavo-likely-ate-about-35-people-not-135-say-scientists",
+   "also": [
+    "https://www.gutenberg.org/files/3810/3810-h/3810-h.htm",
+    "https://www.fieldmuseum.org/blog/tsavo-lions"
+   ]
+  },
+  {
+   "line": "He claimed they killed a hundred and thirty five people. Scientists later tested the lions, and say they ate around thirty five.",
+   "claim": "135 claimed by Patterson; isotope study of hair and bone: about 35 eaten; railway company counted 28",
+   "source": "https://news.ucsc.edu/2009/11/legendary-man-eating-lions-of-tsavo-likely-ate-about-35-people-not-135-say-scientists",
+   "also": [
+    "https://www.fieldmuseum.org/blog/tsavo-lions"
+   ]
+  },
+  {
+   "line": "In 2024, more scientists checked hair stuck in their broken teeth. Some of it was human.",
+   "claim": "Current Biology, October 2024: hair DNA identified giraffe, human, oryx, waterbuck, wildebeest and zebra",
+   "source": "https://news.illinois.edu/genomic-study-identifies-human-animal-hair-in-man-eater-lions-teeth/",
+   "also": [
+    "https://www.sciencenews.org/article/dna-hair-teeth-diet-lions"
+   ]
+  },
+  {
+   "line": "This is a true story. The lions are still here, in a museum in Chicago. And nobody knows for sure why they started.",
+   "claim": "Field Museum display; cause still debated",
+   "source": "https://www.fieldmuseum.org/blog/tsavo-lions",
+   "also": [
+    "https://www.nationalgeographic.com/animals/article/man-eating-lions-teeth-kenya"
+   ]
+  }
+ ]
+}
